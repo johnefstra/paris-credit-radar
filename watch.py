@@ -605,7 +605,12 @@ def main():
     firm_summaries = []
     for f in firms:
         fo = [o for o in offers if o["firm_slug"] == f["slug"]]
+        # Kepler's feed carries sell-side roles under the Ellipsis source key;
+        # they must not inflate the Ellipsis firm card.
+        if f["slug"] == "ellipsis":
+            fo = [o for o in fo if not o.get("sell_side")]
         open_fo = [o for o in fo if o.get("status") == "open"]
+        relevant_fo = [o for o in open_fo if o.get("tier") in ("tier1", "tier2", "tier3")]
         dates = sorted([o["published"] for o in fo if o.get("published")], reverse=True)
         windows = f.get("windows", [])
         rolling = any(w.get("rolling") for w in windows)
@@ -624,9 +629,13 @@ def main():
             "route": f.get("route", ""),
             "language": f.get("language", ""),
             "conversion": f.get("conversion", ""),
+            "out": bool(f.get("out")),
+            "fallback": bool(f.get("fallback")),
+            "direct": bool(f.get("direct")),
             "notes": f.get("notes", ""),
             "manual": f.get("manual", ""),
             "open_count": len(open_fo),
+            "relevant_count": len(relevant_fo),
             "total_count": len(fo),
             "tier1_count": len([o for o in open_fo if o["tier"] == "tier1"]),
             "last_posting": dates[0] if dates else "",
