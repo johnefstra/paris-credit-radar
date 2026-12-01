@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "title": "Paris Credit Desk — Internship Radar",
+    "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
+    "timezone": "Europe/Paris"
+  },
+  "firms": [
+    {
+      "slug": "ivo",
+      "name": "IVO Capital Partners",
+      "short": "IVO",
+      "fyntraq": "https://fyntraq.io/companies/ivo-capital-partners",
+      "route": "Email: gestion@ivocapital.com · ivo-team@ivocapital.com",
+      "language": "English-working",
+      "conversion": "A",
+      "notes": "Independent, ~€3bn, hard-currency EM corporate credit, 60+ countries / 1,700 issuers. Euro HY launched Oct 2025. Credit-analyst internship ran 29 Sep–29 Oct 2026. The advertised PM assistant role is operations, not credit.",
+      "windows": [
+        { "label": "June 2027 start", "from": "2027-01-15", "to": "2027-04-30" },
+        { "label": "September 2027 start", "from": "2027-06-01", "to": "2027-09-30" }
+      ]
+    },
+    {
+      "slug": "eiffel",
+      "name": "Eiffel Investment Group",
+      "short": "Eiffel",
+      "fyntraq": "https://fyntraq.io/companies/eiffel-investment-group",
+      "wp": "https://admin.eiffel-ig.com/wp-json/wp/v2/joboffers?per_page=100",
+      "route": "Email: research_credit@eiffel-ig.com",
+      "language": "French / English",
+      "conversion": "B+",
+      "notes": "Listed credit team, IG + HY, fundamental issuer selection. Fixed Income Analyst internship posted 2 Apr–3 May 2026. January 2027 ESG & bond assistant is live. Watch March–April for an April/September seat.",
+      "windows": [
+        { "label": "April 2027 start", "from": "2027-02-01", "to": "2027-04-30" },
+        { "label": "September 2027 start", "from": "2027-06-01", "to": "2027-09-15" }
+      ]
+    },
+    {
+      "slug": "ofi",
+      "name": "OFI Invest Asset Management",
+      "short": "OFI",
+      "html": "https://www.ofi-invest.com/fr/carriere/nos-offres",
+      "route": "Portal: ofi-invest.com/fr/carriere/nos-offres · Credit research: Jean-Philippe Dorp",
+      "language": "French",
+      "conversion": "B+",
+      "notes": "15 credit analysts under Jean-Philippe Dorp. Credit CDI live Nov 2026; credit stages appear intermittently. Credit stage is the right door, not the CDI.",
+      "windows": [
+        { "label": "Rolling — check monthly", "from": "2026-11-01", "to": "2027-09-30", "rolling": true }
+      ]
+    },
+    {
+      "slug": "dnca",
+      "name": "DNCA Finance",
+      "short": "DNCA",
+      "fyntraq": "https://fyntraq.io/companies/dnca-finance",
+      "html": "https://www.dnca-investments.com/carrieres",
+      "route": "Spontaneous form: carrieres.dnca-investments.com · Named approach to credit team",
+      "language": "French",
+      "conversion": "C",
+      "notes": "€66bn, 13 in fixed income, 72 PMs/analysts. Credit team expanding in 2026; Global Convertibles launched Feb 2026. No credit stage published — risk stages only (Oct–Nov 2026). Spontaneous application is the route.",
+      "windows": [
+        { "label": "Spontaneous — always open", "from": "2026-11-01", "to": "2027-09-30", "rolling": true }
+      ]
+    },
+    {
+      "slug": "montpensier",
+      "name": "Montpensier Arbevel",
+      "short": "Montpensier",
+      "fyntraq": "https://fyntraq.io/companies/montpensier-arbevel",
+      "route": "LinkedIn / montpensier-arbevel.com",
+      "language": "French",
+      "conversion": "C+",
+      "notes": "HY + convertibles team; annual January credit intern. Private-debt internship closed 16 Nov 2026. For April 2027, ask off-cycle; otherwise target January 2028.",
+      "windows": [
+        { "label": "January 2028 intake", "from": "2027-10-01", "to": "2027-12-15" }
+      ]
+    },
+    {
+      "slug": "tikehau",
+      "name": "Tikehau Capital",
+      "short": "Tikehau",
+      "fyntraq": "https://fyntraq.io/companies/tikehau-capital",
+      "route": "TalentView: tikehau-capital-career.talentview.io",
+      "language": "English / French",
+      "conversion": "B",
+      "notes": "Large platform, but the internship flow is private debt, private equity, real estate and risk. Credit research Jan 2027 is a research pool, not an investor seat. Out of lane for this search.",
+      "windows": [
+        { "label": "January 2028 intake", "from": "2027-08-01", "to": "2027-10-31" }
+      ]
+    },
+    {
+      "slug": "cmam",
+      "name": "Crédit Mutuel Asset Management",
+      "short": "CM-AM",
+      "manual": "https://www.cm-am.com/",
+      "route": "Own careers portal",
+      "language": "French",
+      "conversion": "B",
+      "notes": "HY + convertible analyst posting observed 1 Nov 2026. Verify whether stage or CDI before applying. Strong corporate-finance fit.",
+      "windows": [
+        { "label": "October–November 2027", "from": "2027-10-01", "to": "2027-11-30" }
+      ]
+    },
+    {
+      "slug": "carmignac",
+      "name": "Carmignac",
+      "short": "Carmignac",
+      "manual": "https://www.carmignac.com/fr-fr/carrieres",
+      "route": "Own careers site",
+      "language": "French / English",
+      "conversion": "C",
+      "notes": "Credit intern role described as team support. Non-benchmarked credit fund, 75% euro corp / 25% euro HY. Lower conversion signal.",
+      "windows": [
+        { "label": "Rolling — check monthly", "from": "2026-11-01", "to": "2027-09-30", "rolling": true }
+      ]
+    },
+    {
+      "slug": "bpce",
+      "name": "BpCE / Ostrum Asset Management",
+      "short": "BpCE / Ostrum",
+      "manual": "https://recrutement.bpce.fr/job/stage-6-mois-investment-specialist-f-h",
+      "route": "BpCE careers portal",
+      "language": "French / English",
+      "conversion": "C",
+      "notes": "Investment Specialist is a product / RFP / marketing role in the Distribution division — not an investment seat. January 2027. Fallback only.",
+      "windows": [
+        { "label": "October–November 2027", "from": "2027-10-01", "to": "2027-11-30" }
+      ]
+    },
+    {
+      "slug": "lbpam",
+      "name": "LBP AM",
+      "short": "LBP AM",
+      "manual": "https://www.lbpam.com/",
+      "route": "JobTeaser",
+      "language": "French",
+      "conversion": "C",
+      "notes": "Credit stages appear on JobTeaser. Large platform; conversion less direct.",
+      "windows": [
+        { "label": "Rolling — check monthly", "from": "2026-11-01", "to": "2027-09-30", "rolling": true }
+      ]
+    },
+    {
+      "slug": "amundi",
+      "name": "Amundi",
+      "short": "Amundi",
+      "manual": "https://www.amundi.com/",
+      "route": "Own careers portal",
+      "language": "French / English",
+      "conversion": "C",
+      "notes": "Large credit platform, but stages are pooled and conversion is indirect. Brand application only.",
+      "windows": [
+        { "label": "Rolling — check monthly", "from": "2026-11-01", "to": "2027-09-30", "rolling": true }
+      ]
+    },
+    {
+      "slug": "muzinich",
+      "name": "Muzinich & Co",
+      "short": "Muzinich",
+      "manual": "https://muzinich.wd5.myworkdayjobs.com/",
+      "route": "Workday",
+      "language": "English",
+      "conversion": "A (negative)",
+      "notes": "No internship programme. Direct graduate approach only.",
+      "windows": []
+    },
+    {
+      "slug": "ellipsis",
+      "name": "Ellipsis Asset Management (Kepler Cheuvreux)",
+      "short": "Ellipsis",
+      "rss": "https://keplercheuvreux.teamtailor.com/jobs.rss",
+      "route": "Teamtailor: keplercheuvreux.teamtailor.com",
+      "language": "English",
+      "conversion": "C",
+      "notes": "Convertible and credit specialist, ~€11.6bn, 25 staff Paris/Geneva/Milan. High fit, lower conversion. Kepler sell-side research roles are excluded.",
+      "windows": [
+        { "label": "Rolling — check monthly", "from": "2026-11-01", "to": "2027-09-30", "rolling": true }
+      ]
+    },
+    {
+      "slug": "bnpp",
+      "name": "BNP Paribas Asset Management",
+      "short": "BNPP AM",
+      "route": "—",
+      "language": "French / English",
+      "conversion": "—",
+      "notes": "Out: post-AXA IM integration, 2027 hiring disrupted. Do not spend time.",
+      "windows": []
+    }
+  ]
+}
