@@ -121,6 +121,7 @@
       "route": "BpCE careers portal",
       "language": "French / English",
       "conversion": "C",
+      "fallback": true,
       "notes": "Investment Specialist is a product / RFP / marketing role in the Distribution division — not an investment seat. January 2027. Fallback only.",
       "windows": [
         { "label": "October–November 2027", "from": "2027-10-01", "to": "2027-11-30" }
@@ -160,6 +161,7 @@
       "route": "Workday",
       "language": "English",
       "conversion": "A (negative)",
+      "direct": true,
       "notes": "No internship programme. Direct graduate approach only.",
       "windows": []
     },
@@ -182,7 +184,8 @@
       "short": "BNPP AM",
       "route": "—",
       "language": "French / English",
-      "conversion": "—",
+      "conversion": "-",
+      "out": true,
       "notes": "Out: post-AXA IM integration, 2027 hiring disrupted. Do not spend time.",
       "windows": []
     }
