@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<title>Paris Credit Desk — Internship Radar</title>
+<style>
+  :root{
+    --navy:#0B1220;
+    --navy2:#111C31;
+    --ink:#111827;
+    --muted:#6B7280;
+    --line:#E5E7EB;
+    --bg:#F6F7FB;
+    --card:#FFFFFF;
+    --accent:#0F766E;
+    --accent2:#14B8A6;
+    --t1:#047857;
+    --t1bg:#ECFDF5;
+    --t2:#1D4ED8;
+    --t2bg:#EFF6FF;
+    --t3:#B45309;
+    --t3bg:#FFFBEB;
+    --fb:#4B5563;
+    --fbbg:#F3F4F6;
+    --ex:#B91C1C;
+    --exbg:#FEF2F2;
+    --ne:#7C3AED;
+    --nebg:#F5F3FF;
+    --shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.10);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--ink);font-size:14px;line-height:1.5;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  button{font-family:inherit;cursor:pointer}
+  .wrap{max-width:1240px;width:100%;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 70%,#16324a 100%);color:#fff;padding:28px 0 22px}
+  .brand{display:flex;align-items:center;gap:14px;flex-wrap:wrap;width:100%}
+  .brand-text{min-width:0;flex:1 1 260px}
+  .mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--accent2),#0ea5e9);display:flex;align-items:center;justify-content:center;font-weight:800;letter-spacing:.5px;color:#062022;font-size:15px}
+  h1{font-size:24px;line-height:1.15;margin:0;font-weight:750;letter-spacing:-.02em;overflow-wrap:anywhere}
+  .sub{color:#B8C4D6;font-size:13px;margin-top:3px}
+  .header-row{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;width:100%}
+  .stamp{color:#93A4BC;font-size:12px;text-align:right}
+  .stamp b{color:#E5EDF8;font-weight:600}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px;max-width:100%}
+  .stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);border-radius:12px;padding:12px 14px}
+  .stat .n{font-size:24px;font-weight:750;letter-spacing:-.02em;line-height:1.1}
+  .stat .l{font-size:11px;color:#A9B8CC;text-transform:uppercase;letter-spacing:.07em;margin-top:3px}
+  .stat.hot .n{color:#5EEAD4}
+
+  /* Tabs */
+  .tabs{position:sticky;top:0;z-index:20;background:rgba(246,247,251,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .tabs .wrap{display:flex;gap:4px;overflow-x:auto}
+  .tab{background:none;border:0;padding:14px 14px 12px;font-size:13px;font-weight:600;color:var(--muted);border-bottom:2px solid transparent;white-space:nowrap}
+  .tab:hover{color:var(--ink)}
+  .tab.active{color:var(--ink);border-bottom-color:var(--accent)}
+  .tab .cnt{display:inline-block;margin-left:6px;background:#E5E7EB;color:#374151;border-radius:999px;padding:1px 7px;font-size:11px;font-weight:700}
+  .tab.active .cnt{background:var(--accent);color:#fff}
+
+  /* Layout */
+  main{padding:22px 0 60px}
+  .panel{display:none}
+  .panel.active{display:block}
+  .grid{display:grid;gap:14px}
+  .g2{grid-template-columns:1.4fr .9fr}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);min-width:0}
+  .grid > *{min-width:0}
+  .card-h{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 16px;border-bottom:1px solid var(--line)}
+  .card-h h2{font-size:14px;margin:0;font-weight:700;letter-spacing:-.01em}
+  .card-b{padding:16px}
+  .muted{color:var(--muted)}
+  .small{font-size:12px}
+  .tiny{font-size:11px}
+  .empty{padding:26px 16px;text-align:center;color:var(--muted);font-size:13px}
+  .empty b{color:var(--ink)}
+
+  /* Filters */
+  .filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+  .filters input[type=search],.filters select{
+    border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 10px;font-size:12.5px;color:var(--ink);outline:none;
+  }
+  .filters input[type=search]{min-width:220px;flex:1}
+  .filters select{cursor:pointer}
+  .filters input:focus,.filters select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(15,118,110,.12)}
+  .switch{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);user-select:none;cursor:pointer}
+  .switch input{accent-color:var(--accent)}
+  .clear{background:none;border:0;color:var(--muted);font-size:12px;text-decoration:underline}
+
+  /* Table */
+  .tbl-wrap{overflow-x:auto;border-radius:var(--radius);max-width:100%}
+  table{width:100%;border-collapse:collapse;min-width:880px}
+  th{font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);background:#FAFBFC;font-weight:700}
+  td{padding:12px;border-bottom:1px solid #F0F2F5;vertical-align:middle}
+  tr:last-child td{border-bottom:0}
+  tbody tr{cursor:pointer;transition:background .12s}
+  tbody tr:hover{background:#F9FAFB}
+  .firm{font-weight:650;font-size:13px;overflow-wrap:anywhere}
+  .role{font-weight:600;font-size:13px;line-height:1.35;max-width:420px;overflow-wrap:anywhere}
+  .role .meta{font-weight:400;color:var(--muted);font-size:11.5px;margin-top:3px}
+  .new{display:inline-block;background:#0F766E;color:#fff;font-size:9.5px;font-weight:800;letter-spacing:.08em;padding:2px 6px;border-radius:5px;margin-left:6px;vertical-align:2px}
+  .pill{display:inline-block;font-size:10.5px;font-weight:750;padding:3px 8px;border-radius:999px;white-space:nowrap;letter-spacing:.01em}
+  .tier1{color:var(--t1);background:var(--t1bg);border:1px solid #A7F3D0}
+  .tier2{color:var(--t2);background:var(--t2bg);border:1px solid #BFDBFE}
+  .tier3{color:var(--t3);background:var(--t3bg);border:1px solid #FDE68A}
+  .fallback{color:var(--fb);background:var(--fbbg);border:1px solid #E5E7EB}
+  .excluded{color:var(--ex);background:var(--exbg);border:1px solid #FECACA}
+  .not_eligible{color:var(--ne);background:var(--nebg);border:1px solid #DDD6FE}
+  .score{display:flex;align-items:center;gap:7px}
+  .score .bar{width:48px;height:5px;border-radius:99px;background:#E5E7EB;overflow:hidden}
+  .score .bar i{display:block;height:100%;background:var(--accent)}
+  .score .n{font-size:11px;font-weight:700;color:var(--muted);min-width:20px}
+  .date{font-size:11.5px;color:var(--muted);white-space:nowrap}
+  .link{font-size:11.5px;font-weight:650;white-space:nowrap}
+
+  /* Cards */
+  .firm-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .firm-card{padding:15px 16px}
+  .firm-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+  .firm-name{font-size:14px;font-weight:750;letter-spacing:-.01em;overflow-wrap:anywhere}
+  .firm-sub{font-size:11.5px;color:var(--muted);margin-top:2px}
+  .watch{font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:#ECFDF5;color:#047857;border:1px solid #A7F3D0;white-space:nowrap}
+  .watch.off{background:#F3F4F6;color:#6B7280;border-color:#E5E7EB}
+  .kv{display:grid;grid-template-columns:92px 1fr;gap:4px 10px;margin-top:11px;font-size:12px}
+  .kv dt{color:var(--muted)}
+  .kv dd{margin:0;color:var(--ink)}
+  .notes{font-size:12px;color:#374151;margin-top:11px;padding-top:11px;border-top:1px solid #F0F2F5;line-height:1.5;overflow-wrap:anywhere}
+
+  /* Today */
+  .today-list{display:grid;gap:9px}
+  .today-item{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:#fff;cursor:pointer;transition:background .12s}
+  .today-item:hover{background:#F9FAFB}
+  .today-item .dot{width:7px;height:7px;border-radius:99px;background:var(--accent2);margin-top:6px;flex:0 0 auto}
+  .today-item .t{font-weight:650;font-size:12.5px}
+  .today-item .s{font-size:11.5px;color:var(--muted);margin-top:1px}
+  .window{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #F0F2F5;font-size:12.5px}
+  .window:last-child{border-bottom:0}
+  .window .w{color:var(--muted);font-size:11.5px}
+
+  /* Detail drawer */
+  .overlay{position:fixed;inset:0;background:rgba(11,18,32,.45);z-index:60;display:none}
+  .overlay.open{display:block}
+  .drawer{position:fixed;right:0;top:0;bottom:0;width:min(520px,100%);background:#fff;z-index:61;transform:translateX(102%);transition:transform .22s ease;display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(11,18,32,.18)}
+  .drawer.open{transform:translateX(0)}
+  .drawer-h{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+  .drawer-h h3{margin:0;font-size:16px;line-height:1.3;letter-spacing:-.01em}
+  .drawer-b{padding:18px 20px;overflow:auto}
+  .drawer-f{padding:14px 20px;border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;background:#FAFBFC}
+  .close{background:none;border:1px solid var(--line);border-radius:8px;width:32px;height:32px;font-size:16px;color:var(--muted);flex:0 0 auto}
+  .reason{display:flex;gap:8px;padding:7px 0;font-size:12.5px;border-bottom:1px solid #F3F4F6}
+  .reason:last-child{border-bottom:0}
+  .reason .i{color:var(--accent);font-weight:800}
+  .btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 12px;font-size:12px;font-weight:650;color:var(--ink)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn:hover{filter:brightness(.97)}
+  .status-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+  .status-btn{font-size:11px;padding:5px 9px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--muted)}
+  .status-btn.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+  /* Method */
+  .prose{max-width:840px;font-size:13.5px;line-height:1.65}
+  .prose h3{font-size:14px;margin:22px 0 8px}
+  .prose p{margin:0 0 11px;color:#374151}
+  .prose ul{margin:0 0 12px 18px;padding:0;color:#374151}
+  .prose li{margin:4px 0}
+  .callout{background:#F0FDFA;border:1px solid #CCFBF1;border-radius:12px;padding:13px 15px;font-size:12.5px;color:#134E4A;margin:14px 0}
+  .health{display:grid;gap:7px}
+  .hrow{display:flex;justify-content:space-between;gap:10px;font-size:12px;padding:7px 0;border-bottom:1px solid #F3F4F6}
+  .ok{color:#047857;font-weight:700}
+  .err{color:#B91C1C;font-weight:700}
+
+  footer{border-top:1px solid var(--line);padding:20px 0 34px;color:var(--muted);font-size:11.5px}
+  .foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+  @media (max-width:980px){
+    .g2,.g3,.firm-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:640px){
+    h1{font-size:20px}
+    .wrap{padding:0 14px}
+    .header-row{flex-direction:column;align-items:flex-start}
+    .stamp{text-align:left}
+    .stats{gap:8px}
+    .stat{padding:10px 12px}
+    .stat .n{font-size:20px}
+    .stat .l{font-size:9.5px}
+    .filters{gap:6px}
+    .filters input[type=search]{flex:1 1 100%;min-width:0}
+    .filters select{flex:1 1 44%;min-width:0}
+    table{min-width:0;width:100%}
+    thead{display:none}
+    tbody tr{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:12px 2px;border-bottom:1px solid #EEF0F3}
+    tbody td{padding:0;border:0}
+    tbody td:nth-child(1){grid-column:1;grid-row:1}
+    tbody td:nth-child(2){grid-column:1 / span 2;grid-row:2}
+    tbody td:nth-child(3){grid-column:2;grid-row:1;justify-self:end}
+    tbody td:nth-child(4){grid-column:1;grid-row:3}
+    tbody td:nth-child(5),tbody td:nth-child(6),tbody td:nth-child(7){display:none}
+    tbody td:nth-child(8){grid-column:2;grid-row:3;justify-self:end}
+    .role{max-width:100%}
+    .firm-grid{gap:10px}
+    .firm-card{padding:13px}
+    .drawer{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="header-row">
+      <div class="brand">
+        <div class="mark">PCR</div>
+        <div class="brand-text">
+          <h1>Paris Credit Desk — Internship Radar</h1>
+          <div class="sub">Buy-side credit · high yield · convertibles · Paris / IDF · April 2027 or later</div>
+        </div>
+      </div>
+      <div class="stamp">
+        Last run <b id="stamp">—</b><br>
+        <span id="stampRel">—</span>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="n" id="statOpen">—</div><div class="l">Open offers</div></div>
+      <div class="stat hot"><div class="n" id="statNew">—</div><div class="l">New since last run</div></div>
+      <div class="stat"><div class="n" id="statT1">—</div><div class="l">Tier 1 — apply</div></div>
+      <div class="stat"><div class="n" id="statWatch">—</div><div class="l">Firms in window</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="wrap">
+    <button class="tab active" data-tab="today">Today</button>
+    <button class="tab" data-tab="pipeline">Pipeline <span class="cnt" id="cntPipeline">—</span></button>
+    <button class="tab" data-tab="firms">Firms <span class="cnt" id="cntFirms">—</span></button>
+    <button class="tab" data-tab="history">History</button>
+    <button class="tab" data-tab="method">Method</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- TODAY -->
+  <section class="panel active" id="panel-today">
+    <div class="grid g2">
+      <div class="card">
+        <div class="card-h"><h2>New since the last run</h2><span class="small muted" id="newSub">—</span></div>
+        <div class="card-b"><div class="today-list" id="newList"></div></div>
+      </div>
+      <div class="card">
+        <div class="card-h"><h2>Watch windows</h2><span class="small muted">Predicted from posting history</span></div>
+        <div class="card-b" id="watchList"></div>
+      </div>
+    </div>
+
+    <div class="grid g2" style="margin-top:14px">
+      <div class="card">
+        <div class="card-h"><h2>Tier 1 — apply now</h2><a class="small" href="#" data-goto="pipeline">Open pipeline →</a></div>
+        <div class="card-b"><div class="today-list" id="tier1List"></div></div>
+      </div>
+      <div class="card">
+        <div class="card-h"><h2>Next windows</h2><span class="small muted">What to watch next</span></div>
+        <div class="card-b" id="nextList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIPELINE -->
+  <section class="panel" id="panel-pipeline">
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search firm or role…" />
+      <select id="fTier">
+        <option value="">All tiers</option>
+        <option value="tier1">Tier 1 — apply now</option>
+        <option value="tier2">Tier 2 — strong fit</option>
+        <option value="tier3">Tier 3 — adjacent</option>
+        <option value="fallback">Fallback</option>
+        <option value="not_eligible">Not eligible</option>
+        <option value="excluded">Excluded</option>
+      </select>
+      <select id="fSeat">
+        <option value="">All seats</option>
+        <option value="investor">Investor</option>
+        <option value="research">Research pool</option>
+        <option value="ops">Operations</option>
+        <option value="product">Product / RFP</option>
+        <option value="other">Other</option>
+      </select>
+      <select id="fLane">
+        <option value="">All lanes</option>
+        <option value="credit">Credit / HY</option>
+        <option value="convertibles">Convertibles</option>
+        <option value="other">Other</option>
+        <option value="out">Out of scope</option>
+      </select>
+      <select id="fStart">
+        <option value="">All starts</option>
+        <option value="apr_sep_2027">April–Sept 2027</option>
+        <option value="jan_mar_2027">Jan–Mar 2027</option>
+        <option value="2028_plus">2028+</option>
+        <option value="unknown">Not stated</option>
+      </select>
+      <label class="switch"><input type="checkbox" id="showExcluded" /> Show excluded</label>
+      <button class="clear" id="clearFilters">Clear</button>
+    </div>
+
+    <div class="card">
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:110px">Tier</th>
+              <th>Firm / role</th>
+              <th style="width:90px">Score</th>
+              <th style="width:110px">Start</th>
+              <th style="width:120px">Seat</th>
+              <th style="width:100px">Lane</th>
+              <th style="width:100px">Published</th>
+              <th style="width:70px">Open</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+      <div class="empty" id="emptyPipeline" style="display:none"></div>
+    </div>
+  </section>
+
+  <!-- FIRMS -->
+  <section class="panel" id="panel-firms">
+    <div class="firm-grid" id="firmGrid"></div>
+  </section>
+
+  <!-- HISTORY -->
+  <section class="panel" id="panel-history">
+    <div class="card">
+      <div class="card-h"><h2>Closed roles — posting history</h2><span class="small muted">Used to predict the next window</span></div>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:150px">Firm</th>
+              <th>Role</th>
+              <th style="width:110px">Published</th>
+              <th style="width:110px">Closed</th>
+              <th style="width:90px">Days</th>
+              <th style="width:100px">Seat</th>
+            </tr>
+          </thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+      </div>
+      <div class="empty" id="emptyHistory" style="display:none"></div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="panel" id="panel-method">
+    <div class="grid g2">
+      <div class="card"><div class="card-b prose">
+        <h3 style="margin-top:0">The filter</h3>
+        <p>Every offer is tested against four questions. Two or more “yes” means it is an investment seat. The title is not the test — “Investment Specialist” can be a product/RFP role, and “Portfolio Management Assistant” can be operations.</p>
+        <ul>
+          <li>Does the intern write notes that reach the investment committee?</li>
+          <li>Does the intern sit with PMs, or in a separate research pool?</li>
+          <li>Is there one named PM who owns the intern?</li>
+          <li>Has that team converted a stage into a CDI before?</li>
+        </ul>
+
+        <h3>Tiers</h3>
+        <ul>
+          <li><b>Tier 1 — apply now:</b> investor seat, credit/HY/convertibles, start April–September 2027, eligible stage.</li>
+          <li><b>Tier 2 — strong fit, timing off:</b> investor or research seat in credit, but January–March start or start not stated.</li>
+          <li><b>Tier 3 — adjacent:</b> research pool, ESG, assistant, or credit-adjacent product role.</li>
+          <li><b>Fallback:</b> operations, product, or non-credit.</li>
+          <li><b>Not eligible:</b> CDI / full-time.</li>
+          <li><b>Excluded:</b> sell-side research, private credit, CLO, real estate, infrastructure, private equity, special situations.</li>
+        </ul>
+
+        <div class="callout">The score is transparent, not magic: seat 30, lane 20, start 25, language 10, conversion 15, eligibility 5. It is a sorting device — the reasons in each row matter more than the number.</div>
+
+        <h3>What this site does not do</h3>
+        <p>It does not scrape LinkedIn, JobTeaser or Welcome to the Jungle. Those block bots and their terms prohibit it. It links out to them and flags the firms where a manual check is required.</p>
+      </div></div>
+
+      <div class="grid" style="align-content:start">
+        <div class="card"><div class="card-h"><h2>Source health</h2><span class="small muted">Last run</span></div><div class="card-b health" id="healthList"></div></div>
+        <div class="card"><div class="card-h"><h2>How to use it</h2></div><div class="card-b prose" style="font-size:12.5px">
+          <p><b>Every morning:</b> open Today. If there is a Tier 1, apply the same day. If there is a new Tier 2, read the role and decide within 48 hours.</p>
+          <p><b>Every Monday:</b> open Firms. Check the “watch now” cards. If a firm is in its historical window and has no posting, send the speculative note that week.</p>
+          <p><b>Every Friday:</b> open History. Look for a pattern you can use — a firm that posts every April, or a role that reopened after 30 days.</p>
+          <p><b>Status:</b> click a row and mark it applied / replied / interview. It is stored in this browser only.</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>Paris credit search · data from public career pages.</div>
+    <div id="footStamp">—</div>
+  </div>
+</footer>
+
+<!-- Drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-h">
+    <div>
+      <div class="small muted" id="dFirm">—</div>
+      <h3 id="dTitle">—</h3>
+    </div>
+    <button class="close" id="dClose" aria-label="Close">×</button>
+  </div>
+  <div class="drawer-b" id="dBody"></div>
+  <div class="drawer-f" id="dFoot"></div>
+</aside>
+
+<script>
+const state = {
+  data: null,
+  tab: "today",
+  q: "",
+  tier: "",
+  seat: "",
+  lane: "",
+  start: "",
+  showExcluded: false,
+  statuses: JSON.parse(localStorage.getItem("pcr_status") || "{}")
+};
+
+const TIER_LABEL = {
+  tier1: "Tier 1 — apply",
+  tier2: "Tier 2 — strong fit",
+  tier3: "Tier 3 — adjacent",
+  fallback: "Fallback",
+  not_eligible: "Not eligible",
+  excluded: "Excluded"
+};
+const SEAT_LABEL = { investor:"Investor", research:"Research pool", ops:"Operations", product:"Product / RFP", other:"Other" };
+const LANE_LABEL = { credit:"Credit / HY", convertibles:"Convertibles", other:"Other", out:"Out of scope" };
+const START_LABEL = { apr_sep_2027:"Apr–Sep 2027", jan_mar_2027:"Jan–Mar 2027", "2028_plus":"2028+", before_2027:"Before 2027", unknown:"Not stated" };
+
+function esc(s){ return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function fmtDate(s){ if(!s) return "—"; const d = new Date(s); if(isNaN(d)) return s; return d.toLocaleDateString("en-GB",{day:"2-digit",month:"short",year:"numeric"}); }
+function daysBetween(a,b){ if(!a||!b) return ""; const d=(new Date(b)-new Date(a))/86400000; return isFinite(d)&&d>=0?Math.round(d):""; }
+function todayISO(){ return new Date().toISOString().slice(0,10); }
+
+async function load(){
+  try{
+    const r = await fetch("data.json?t=" + Date.now(), {cache:"no-store"});
+    if(!r.ok) throw new Error("HTTP " + r.status);
+    state.data = await r.json();
+    renderAll();
+  }catch(e){
+    document.getElementById("tbody").innerHTML = `<tr><td colspan="8"><div class="empty">Could not load <b>data.json</b>.<br>Run <code>python watch.py</code> and open the site through a local server, or use the hosted version.<br><span class="tiny">${esc(e.message)}</span></div></td></tr>`;
+  }
+}
+
+function renderAll(){
+  const d = state.data; if(!d) return;
+  document.getElementById("stamp").textContent = new Date(d.generated_at).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"});
+  const ageMin = Math.round((Date.now() - new Date(d.generated_at).getTime()) / 60000);
+  document.getElementById("stampRel").textContent = ageMin < 1 ? "just now" : ageMin < 60 ? `${ageMin} min ago` : `${Math.round(ageMin / 60)} h ago`;
+  document.getElementById("footStamp").textContent = "Data generated " + new Date(d.generated_at).toLocaleString("en-GB");
+  const open = d.offers.filter(o=>o.status==="open");
+  document.getElementById("statOpen").textContent = open.length;
+  document.getElementById("statNew").textContent = open.filter(o=>o.is_new).length;
+  document.getElementById("statT1").textContent = open.filter(o=>o.tier==="tier1").length;
+  document.getElementById("statWatch").textContent = d.firms.filter(f=>watchNow(f)).length;
+  document.getElementById("cntPipeline").textContent = open.length;
+  document.getElementById("cntFirms").textContent = d.firms.length;
+  renderToday(); renderPipeline(); renderFirms(); renderHistory(); renderHealth();
+}
+
+function watchNow(f){
+  const t = todayISO();
+  return (f.windows||[]).some(w => !w.rolling && w.from && w.to && w.from <= t && t <= w.to);
+}
+
+function renderToday(){
+  const d = state.data; if(!d) return;
+  const open = d.offers.filter(o=>o.status==="open");
+  const fresh = open.filter(o=>o.is_new);
+  const newList = document.getElementById("newList");
+  document.getElementById("newSub").textContent = fresh.length ? `${fresh.length} new` : "No new offers";
+  if(!fresh.length){
+    const latest = open.filter(o=>o.published && o.tier!=="excluded").sort((a,b)=>b.published.localeCompare(a.published)).slice(0,4);
+    newList.innerHTML = `<div class="empty">No new offers since the last run.<br><b>Use the time on a speculative note</b> — check the watch windows on the right.</div>`
+      + (latest.length ? `<div class="small muted" style="margin:12px 0 2px;text-transform:uppercase;letter-spacing:.07em;font-weight:700">Latest captured</div>` + latest.map(o=>`
+        <div class="today-item" data-id="${esc(o.id)}">
+          <span class="dot" style="background:#94A3B8"></span>
+          <div><div class="t">${esc(o.title)}</div>
+          <div class="s">${esc(o.firm)} · published ${fmtDate(o.published)} · ${esc(TIER_LABEL[o.tier]||o.tier)}</div></div>
+        </div>`).join("") : "");
+    newList.querySelectorAll("[data-id]").forEach(el=>el.onclick=()=>openDetail(el.dataset.id));
+  }else{
+    newList.innerHTML = fresh.slice(0,8).map(o=>`
+      <div class="today-item" data-id="${esc(o.id)}">
+        <span class="dot"></span>
+        <div><div class="t">${esc(o.title)} <span class="new">NEW</span></div>
+        <div class="s">${esc(o.firm)} · ${esc(TIER_LABEL[o.tier]||o.tier)} · ${esc(START_LABEL[o.start_bucket]||"")}</div></div>
+      </div>`).join("");
+    newList.querySelectorAll("[data-id]").forEach(el=>el.onclick=()=>openDetail(el.dataset.id));
+  }
+
+  const tier1 = open.filter(o=>o.tier==="tier1");
+  const near = open.filter(o=>o.tier==="tier3").slice(0,3);
+  const t1 = document.getElementById("tier1List");
+  if(!tier1.length){
+    t1.innerHTML = `<div class="empty">No Tier 1 live right now.<br><b>That is the market, not the search.</b> Work the watch windows and the speculative notes.</div>`
+      + (near.length ? `<div class="small muted" style="margin:12px 0 2px;text-transform:uppercase;letter-spacing:.07em;font-weight:700">Closest live roles</div>` + near.map(o=>`
+        <div class="today-item" data-id="${esc(o.id)}">
+          <span class="dot" style="background:#B45309"></span>
+          <div><div class="t">${esc(o.title)}</div>
+          <div class="s">${esc(o.firm)} · ${esc(TIER_LABEL[o.tier]||o.tier)} · ${esc(START_LABEL[o.start_bucket]||"")}</div></div>
+        </div>`).join("") : "");
+    t1.querySelectorAll("[data-id]").forEach(el=>el.onclick=()=>openDetail(el.dataset.id));
+  }else{
+    t1.innerHTML = tier1.slice(0,8).map(o=>`
+      <div class="today-item" data-id="${esc(o.id)}">
+        <span class="dot" style="background:#047857"></span>
+        <div><div class="t">${esc(o.title)}</div>
+        <div class="s">${esc(o.firm)} · score ${o.score} · ${esc(START_LABEL[o.start_bucket]||"")}</div></div>
+      </div>`).join("");
+    t1.querySelectorAll("[data-id]").forEach(el=>el.onclick=()=>openDetail(el.dataset.id));
+  }
+
+  const watch = d.firms.filter(watchNow);
+  const rolling = d.firms.filter(f=>f.rolling && !watchNow(f));
+  const wl = document.getElementById("watchList");
+  let whtml = watch.length ? watch.map(f=>`
+    <div class="window"><div><b>${esc(f.short)}</b><div class="w">${esc(f.next_window?.label || "Window open")}</div></div><div class="watch">Watch now</div></div>
+  `).join("") : `<div class="empty">No specific posting window is open today.<br>Check <b>Firms</b> for the next dates.</div>`;
+  if(rolling.length){
+    whtml += `<div class="small muted" style="margin:12px 0 2px;text-transform:uppercase;letter-spacing:.07em;font-weight:700">Rolling checks</div>`
+      + rolling.map(f=>`<div class="window"><div><b>${esc(f.short)}</b><div class="w">${esc(f.windows?.[0]?.label || "Rolling")}</div></div><div class="watch off">Monthly</div></div>`).join("");
+  }
+  wl.innerHTML = whtml;
+
+  const upcoming = d.firms.filter(f=>f.next_window).sort((a,b)=>a.next_window.from.localeCompare(b.next_window.from)).slice(0,6);
+  const nl = document.getElementById("nextList");
+  nl.innerHTML = upcoming.length ? upcoming.map(f=>`
+    <div class="window"><div><b>${esc(f.short)}</b><div class="w">${esc(f.next_window.label)}</div></div><div class="small muted">${fmtDate(f.next_window.from)}</div></div>
+  `).join("") : `<div class="empty">No future windows configured.</div>`;
+}
+
+function filtered(){
+  const d = state.data; if(!d) return [];
+  let list = d.offers.filter(o=>o.status==="open");
+  if(!state.showExcluded) list = list.filter(o=>o.tier!=="excluded");
+  if(state.q){
+    const q = state.q.toLowerCase();
+    list = list.filter(o=>(o.firm+" "+o.title+" "+(o.location||"")).toLowerCase().includes(q));
+  }
+  if(state.tier) list = list.filter(o=>o.tier===state.tier);
+  if(state.seat) list = list.filter(o=>o.seat===state.seat);
+  if(state.lane) list = list.filter(o=>o.lane===state.lane);
+  if(state.start) list = list.filter(o=>o.start_bucket===state.start);
+  return list;
+}
+
+function renderPipeline(){
+  const list = filtered();
+  const tb = document.getElementById("tbody");
+  const empty = document.getElementById("emptyPipeline");
+  if(!list.length){
+    tb.innerHTML = "";
+    empty.style.display = "block";
+    empty.innerHTML = `No offers match these filters.<br><b>Try “Show excluded”</b> or clear the filters.`;
+    return;
+  }
+  empty.style.display = "none";
+  tb.innerHTML = list.map(o=>{
+    const st = state.statuses[o.id];
+    return `<tr data-id="${esc(o.id)}">
+      <td><span class="pill ${esc(o.tier)}">${esc(TIER_LABEL[o.tier]||o.tier)}</span>${st?`<div class="tiny muted" style="margin-top:4px">${esc(st)}</div>`:""}</td>
+      <td><div class="firm">${esc(o.firm)}${o.is_new?'<span class="new">NEW</span>':""}${o.stale?'<span class="new" style="background:#6B7280">CACHED</span>':""}</div><div class="role">${esc(o.title)}<div class="meta">${esc(o.location||"")}${o.contract?" · "+esc(o.contract):""}</div></div></td>
+      <td><div class="score"><div class="bar"><i style="width:${o.score}%"></i></div><span class="n">${o.score}</span></div></td>
+      <td class="date">${esc(START_LABEL[o.start_bucket]||"—")}</td>
+      <td class="small">${esc(SEAT_LABEL[o.seat]||o.seat)}</td>
+      <td class="small">${esc(LANE_LABEL[o.lane]||o.lane)}</td>
+      <td class="date">${o.published?fmtDate(o.published):"—"}</td>
+      <td><a class="link" href="${esc(o.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Open ↗</a></td>
+    </tr>`;
+  }).join("");
+  tb.querySelectorAll("tr[data-id]").forEach(tr=>tr.onclick=()=>openDetail(tr.dataset.id));
+}
+
+function renderFirms(){
+  const d = state.data; if(!d) return;
+  const grid = document.getElementById("firmGrid");
+  const order = {tier1:0,tier2:1,tier3:2,fallback:3,not_eligible:4,excluded:5};
+  const firms = [...d.firms].sort((a,b)=>{
+    const aw=watchNow(a)?0:1, bw=watchNow(b)?0:1;
+    if(aw!==bw) return aw-bw;
+    return b.tier1_count-a.tier1_count || b.open_count-a.open_count || a.name.localeCompare(b.name);
+  });
+  grid.innerHTML = firms.map(f=>`
+    <div class="card firm-card">
+      <div class="firm-top">
+        <div><div class="firm-name">${esc(f.name)}</div><div class="firm-sub">${esc(f.language||"")} · conversion ${esc(f.conversion||"—")}</div></div>
+        <div class="watch ${watchNow(f)?"":"off"}">${watchNow(f)?"Watch now":(f.rolling?"Monthly":"Watch")}</div>
+      </div>
+      <dl class="kv">
+        <dt>Open now</dt><dd>${f.open_count} · ${f.tier1_count} Tier 1</dd>
+        <dt>Last posting</dt><dd>${f.last_posting?fmtDate(f.last_posting):"—"}</dd>
+        <dt>Next window</dt><dd>${f.next_window?esc(f.next_window.label)+" · from "+fmtDate(f.next_window.from):(f.rolling?"Rolling — check monthly":"—")}</dd>
+        <dt>Route</dt><dd class="small">${esc(f.route||"—")}</dd>
+      </dl>
+      <div class="notes">${esc(f.notes||"")}</div>
+      ${f.manual?`<div style="margin-top:10px"><a class="link" href="${esc(f.manual)}" target="_blank" rel="noopener">Check manually ↗</a></div>`:""}
+    </div>`).join("");
+}
+
+function renderHistory(){
+  const d = state.data; if(!d) return;
+  const closed = d.offers.filter(o=>o.status==="closed").sort((a,b)=>(b.closed||b.published||"").localeCompare(a.closed||a.published||""));
+  const tb = document.getElementById("historyBody");
+  const empty = document.getElementById("emptyHistory");
+  if(!closed.length){
+    tb.innerHTML = ""; empty.style.display="block";
+    empty.innerHTML = "No closed roles captured yet. They will appear as the collector runs over time.";
+    return;
+  }
+  empty.style.display="none";
+  tb.innerHTML = closed.map(o=>`
+    <tr data-id="${esc(o.id)}">
+      <td class="firm">${esc(o.firm)}</td>
+      <td class="role">${esc(o.title)}</td>
+      <td class="date">${o.published?fmtDate(o.published):"—"}</td>
+      <td class="date">${o.closed?fmtDate(o.closed):"—"}</td>
+      <td class="date">${daysBetween(o.published,o.closed)||"—"}</td>
+      <td class="small">${esc(SEAT_LABEL[o.seat]||o.seat)}</td>
+    </tr>`).join("");
+  tb.querySelectorAll("tr[data-id]").forEach(tr=>tr.onclick=()=>openDetail(tr.dataset.id));
+}
+
+function renderHealth(){
+  const d = state.data; if(!d) return;
+  const el = document.getElementById("healthList");
+  if(!d.health?.length){ el.innerHTML = `<div class="empty">No source data.</div>`; return; }
+  el.innerHTML = d.health.map(h=>`
+    <div class="hrow"><div><b>${esc(h.firm)}</b> <span class="muted">· ${esc(h.source)}</span></div>
+    <div class="${h.status==="ok"?"ok":"err"}">${h.status==="ok"?`${h.count} found`:`failed`}</div></div>`).join("");
+}
+
+function openDetail(id){
+  const o = state.data?.offers.find(x=>x.id===id); if(!o) return;
+  document.getElementById("dFirm").textContent = o.firm + " · " + (TIER_LABEL[o.tier]||o.tier);
+  document.getElementById("dTitle").textContent = o.title;
+  const st = state.statuses[o.id] || "";
+  document.getElementById("dBody").innerHTML = `
+    <div style="display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px">
+      <span class="pill ${esc(o.tier)}">${esc(TIER_LABEL[o.tier]||o.tier)}</span>
+      <span class="pill fallback">Score ${o.score}</span>
+      <span class="pill fallback">${esc(SEAT_LABEL[o.seat]||o.seat)}</span>
+      <span class="pill fallback">${esc(LANE_LABEL[o.lane]||o.lane)}</span>
+    </div>
+    <dl class="kv" style="margin-top:0">
+      <dt>Start</dt><dd>${esc(START_LABEL[o.start_bucket]||"—")}</dd>
+      <dt>Contract</dt><dd>${esc(o.contract||"—")}</dd>
+      <dt>Location</dt><dd>${esc(o.location||"—")}</dd>
+      <dt>Published</dt><dd>${o.published?fmtDate(o.published):"—"}</dd>
+      <dt>Source</dt><dd>${esc(o.source||"—")}</dd>
+    </dl>
+    <div style="margin-top:16px"><div class="small muted" style="text-transform:uppercase;letter-spacing:.07em;font-weight:700;margin-bottom:6px">Why this tier</div>
+      ${(o.reasons||[]).map(r=>`<div class="reason"><span class="i">›</span><span>${esc(r)}</span></div>`).join("") || '<div class="muted small">No reasons recorded.</div>'}
+    </div>
+    <div style="margin-top:16px"><div class="small muted" style="text-transform:uppercase;letter-spacing:.07em;font-weight:700;margin-bottom:6px">Status</div>
+      <div class="status-row">
+        ${["to apply","applied","replied","interview","rejected"].map(s=>`<button class="status-btn ${st===s?"active":""}" data-status="${esc(s)}">${esc(s)}</button>`).join("")}
+      </div>
+    </div>`;
+  document.getElementById("dFoot").innerHTML = `
+    <a class="btn primary" href="${esc(o.url)}" target="_blank" rel="noopener">Open offer ↗</a>
+    <button class="btn" id="copyLink">Copy link</button>
+    <button class="btn" id="clearStatus">Clear status</button>`;
+  document.querySelectorAll("#dBody [data-status]").forEach(b=>b.onclick=()=>{
+    state.statuses[o.id] = b.dataset.status;
+    localStorage.setItem("pcr_status", JSON.stringify(state.statuses));
+    openDetail(o.id); renderPipeline();
+  });
+  document.getElementById("copyLink").onclick = async()=>{
+    try{ await navigator.clipboard.writeText(o.url); document.getElementById("copyLink").textContent="Copied"; }catch(e){}
+  };
+  document.getElementById("clearStatus").onclick = ()=>{
+    delete state.statuses[o.id];
+    localStorage.setItem("pcr_status", JSON.stringify(state.statuses));
+    openDetail(o.id); renderPipeline();
+  };
+  document.getElementById("overlay").classList.add("open");
+  document.getElementById("drawer").classList.add("open");
+  document.getElementById("drawer").setAttribute("aria-hidden","false");
+}
+
+function closeDetail(){
+  document.getElementById("overlay").classList.remove("open");
+  document.getElementById("drawer").classList.remove("open");
+  document.getElementById("drawer").setAttribute("aria-hidden","true");
+}
+
+function switchTab(tab, push=true){
+  state.tab = tab;
+  document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active", t.dataset.tab===tab));
+  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active", p.id==="panel-"+tab));
+  if(push){
+    try{ history.replaceState(null, "", "#" + tab); }catch(e){}
+  }
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>switchTab(t.dataset.tab));
+document.querySelectorAll("[data-goto]").forEach(a=>a.onclick=e=>{e.preventDefault();switchTab(a.dataset.goto)});
+document.getElementById("dClose").onclick = closeDetail;
+document.getElementById("overlay").onclick = closeDetail;
+document.addEventListener("keydown", e=>{ if(e.key==="Escape") closeDetail(); });
+
+const q = document.getElementById("q");
+q.oninput = e=>{ state.q = e.target.value; renderPipeline(); };
+document.getElementById("fTier").onchange = e=>{ state.tier=e.target.value; renderPipeline(); };
+document.getElementById("fSeat").onchange = e=>{ state.seat=e.target.value; renderPipeline(); };
+document.getElementById("fLane").onchange = e=>{ state.lane=e.target.value; renderPipeline(); };
+document.getElementById("fStart").onchange = e=>{ state.start=e.target.value; renderPipeline(); };
+document.getElementById("showExcluded").onchange = e=>{ state.showExcluded=e.target.checked; renderPipeline(); };
+document.getElementById("clearFilters").onclick = ()=>{
+  state.q=""; state.tier=""; state.seat=""; state.lane=""; state.start=""; state.showExcluded=false;
+  q.value=""; document.getElementById("fTier").value=""; document.getElementById("fSeat").value="";
+  document.getElementById("fLane").value=""; document.getElementById("fStart").value="";
+  document.getElementById("showExcluded").checked=false;
+  renderPipeline();
+};
+
+window.addEventListener("hashchange", ()=>{
+  const t = (location.hash || "").replace("#","");
+  if(["today","pipeline","firms","history","method"].includes(t)) switchTab(t, false);
+});
+const initialTab = (location.hash || "").replace("#","");
+if(["today","pipeline","firms","history","method"].includes(initialTab)) switchTab(initialTab, false);
+
+load();
+</script>
+</body>
+</html>
