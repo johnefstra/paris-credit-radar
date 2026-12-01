@@ -132,6 +132,7 @@
   .firm-sub{font-size:11.5px;color:var(--muted);margin-top:2px}
   .watch{font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:#ECFDF5;color:#047857;border:1px solid #A7F3D0;white-space:nowrap}
   .watch.off{background:#F3F4F6;color:#6B7280;border-color:#E5E7EB}
+  .watch.out{background:#FEF2F2;color:#B91C1C;border-color:#FECACA}
   .kv{display:grid;grid-template-columns:92px 1fr;gap:4px 10px;margin-top:11px;font-size:12px}
   .kv dt{color:var(--muted)}
   .kv dd{margin:0;color:var(--ink)}
@@ -617,10 +618,10 @@ function renderFirms(){
     <div class="card firm-card">
       <div class="firm-top">
         <div><div class="firm-name">${esc(f.name)}</div><div class="firm-sub">${esc(f.language||"")} · conversion ${esc(f.conversion||"—")}</div></div>
-        <div class="watch ${watchNow(f)?"":"off"}">${watchNow(f)?"Watch now":(f.rolling?"Monthly":"Watch")}</div>
+        ${f.out?'<div class="watch out">OUT</div>':f.fallback?'<div class="watch off">FALLBACK</div>':f.direct?'<div class="watch off">DIRECT</div>':`<div class="watch ${watchNow(f)?"":"off"}">${watchNow(f)?"Watch now":(f.rolling?"Monthly":"Watch")}</div>`}
       </div>
       <dl class="kv">
-        <dt>Open now</dt><dd>${f.open_count} · ${f.tier1_count} Tier 1</dd>
+        <dt>Open now</dt><dd>${f.open_count} open · ${f.relevant_count ?? 0} relevant · ${f.tier1_count} Tier 1</dd>
         <dt>Last posting</dt><dd>${f.last_posting?fmtDate(f.last_posting):"—"}</dd>
         <dt>Next window</dt><dd>${f.next_window?esc(f.next_window.label)+" · from "+fmtDate(f.next_window.from):(f.rolling?"Rolling — check monthly":"—")}</dd>
         <dt>Route</dt><dd class="small">${esc(f.route||"—")}</dd>
