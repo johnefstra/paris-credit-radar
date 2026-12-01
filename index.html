@@ -501,7 +501,8 @@ function renderToday(){
   const newList = document.getElementById("newList");
   document.getElementById("newSub").textContent = fresh.length ? `${fresh.length} new` : "No new offers";
   if(!fresh.length){
-    const latest = open.filter(o=>o.published && o.tier!=="excluded").sort((a,b)=>b.published.localeCompare(a.published)).slice(0,4);
+    const rank = {tier1:0,tier2:1,tier3:2,fallback:3,not_eligible:4};
+    const latest = open.filter(o=>o.published && o.tier!=="excluded").sort((a,b)=>(rank[a.tier]??9)-(rank[b.tier]??9) || b.published.localeCompare(a.published)).slice(0,4);
     newList.innerHTML = `<div class="empty">No new offers since the last run.<br><b>Use the time on a speculative note</b> — check the watch windows on the right.</div>`
       + (latest.length ? `<div class="small muted" style="margin:12px 0 2px;text-transform:uppercase;letter-spacing:.07em;font-weight:700">Latest captured</div>` + latest.map(o=>`
         <div class="today-item" data-id="${esc(o.id)}">
