@@ -4,15 +4,15 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-03T05:08:44.568549+00:00",
-  "today": "2026-12-03",
+  "generated_at": "2026-12-04T06:00:29.388446+00:00",
+  "today": "2026-12-04",
   "counts": {
     "total": 24,
-    "new": 0,
+    "new": 1,
     "tier1": 0,
     "tier2": 0,
-    "tier3": 2,
-    "excluded": 12
+    "tier3": 3,
+    "excluded": 11
   },
   "offers": [
     {
@@ -99,6 +99,34 @@
       ],
       "first_seen": "2026-11-22",
       "is_new": false
+    },
+    {
+      "firm_slug": "tikehau",
+      "firm": "Tikehau Capital",
+      "title": "Internship - Fixed Income (H/F) - March 2027",
+      "url": "https://fyntraq.io/offers/internship-fixed-income-march-2027-tikehau-capital-paris-23b685dc90ecd908e3e232f5c28d9feb86d46bff60111e631310f8b7e19dd960",
+      "source": "Fyntraq",
+      "contract": "Internship",
+      "published": "2026-12-01",
+      "closed": "",
+      "location": "Paris, France",
+      "status": "open",
+      "id": "6352d76d7cc3c20d",
+      "seat": "other",
+      "lane": "credit",
+      "sell_side": false,
+      "language": "French required",
+      "start_bucket": "jan_mar_2027",
+      "eligible": true,
+      "score": 52,
+      "tier": "tier3",
+      "reasons": [
+        "Lane: credit.",
+        "Start window: January–March 2027 — before your April target.",
+        "French required — a real filter at A2."
+      ],
+      "first_seen": "2026-12-04",
+      "is_new": true
     },
     {
       "firm_slug": "ofi",
@@ -763,14 +791,14 @@
       "firm_slug": "eiffel",
       "firm": "Eiffel Investment Group",
       "title": "Stage - Venture Capital",
-      "url": "https://fyntraq.io/offers/stage-venture-capital-eiffel-investment-group-paris-3a53ffd181969d3b1bd0f8813fd896c80f187b01cac96c6117a2a891d5a5bfd2",
+      "url": "https://fyntraq.io/companies/eiffel-investment-group",
       "source": "Fyntraq",
       "contract": "Internship",
       "published": "2026-11-04",
-      "closed": "",
-      "location": "Paris, France",
-      "status": "open",
-      "id": "a22d4f6d9eee4175",
+      "closed": "2026-12-03",
+      "location": "Paris",
+      "status": "closed",
+      "id": "2d9da5604d676259",
       "seat": "other",
       "lane": "out",
       "sell_side": false,
@@ -783,8 +811,8 @@
         "Private credit / PE / real estate / infrastructure — out of scope.",
         "Start date not stated — verify before applying."
       ],
-      "first_seen": "2026-11-22",
-      "is_new": false
+      "first_seen": "2026-12-04",
+      "is_new": true
     },
     {
       "firm_slug": "ofi",
@@ -1343,7 +1371,7 @@
       "direct": false,
       "notes": "Listed credit team, IG + HY, fundamental issuer selection. Fixed Income Analyst internship posted 2 Apr–3 May 2026. January 2027 ESG & bond assistant is live. Watch March–April for an April/September seat.",
       "manual": "",
-      "open_count": 1,
+      "open_count": 0,
       "relevant_count": 0,
       "total_count": 9,
       "tier1_count": 0,
@@ -1470,11 +1498,11 @@
       "direct": false,
       "notes": "Large platform, but the internship flow is private debt, private equity, real estate and risk. Credit research Jan 2027 is a research pool, not an investor seat. Out of lane for this search.",
       "manual": "",
-      "open_count": 9,
-      "relevant_count": 1,
-      "total_count": 19,
+      "open_count": 10,
+      "relevant_count": 2,
+      "total_count": 20,
       "tier1_count": 0,
-      "last_posting": "2026-11-13",
+      "last_posting": "2026-12-01",
       "windows": [
         {
           "label": "January 2028 intake",
@@ -1770,7 +1798,7 @@
       "source": "Fyntraq",
       "status": "ok",
       "http": 200,
-      "count": 20
+      "count": 21
     },
     {
       "firm": "Ellipsis Asset Management (Kepler Cheuvreux)",
