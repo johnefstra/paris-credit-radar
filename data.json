@@ -4,10 +4,10 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-04T06:00:29.388446+00:00",
-  "today": "2026-12-04",
+  "generated_at": "2026-12-05T14:26:37.681162+00:00",
+  "today": "2026-12-05",
   "counts": {
-    "total": 24,
+    "total": 25,
     "new": 1,
     "tier1": 0,
     "tier2": 0,
@@ -126,7 +126,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "ofi",
@@ -316,6 +316,33 @@
       ],
       "first_seen": "2026-11-22",
       "is_new": false
+    },
+    {
+      "firm_slug": "ofi",
+      "firm": "OFI Invest Asset Management",
+      "title": "Analyste risques stage 6 mois (F/H)",
+      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
+      "source": "OFI HTML",
+      "contract": "Stage",
+      "published": "",
+      "closed": "",
+      "location": "Issy-les-Moulineaux",
+      "status": "open",
+      "id": "1989615c4e22026e",
+      "seat": "other",
+      "lane": "other",
+      "sell_side": false,
+      "language": "French required",
+      "start_bucket": "unknown",
+      "eligible": true,
+      "score": 38,
+      "tier": "fallback",
+      "reasons": [
+        "Start date not stated — verify before applying.",
+        "French required — a real filter at A2."
+      ],
+      "first_seen": "2026-12-05",
+      "is_new": true
     },
     {
       "firm_slug": "ofi",
@@ -812,7 +839,7 @@
         "Start date not stated — verify before applying."
       ],
       "first_seen": "2026-12-04",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "ofi",
@@ -1408,9 +1435,9 @@
       "direct": false,
       "notes": "15 credit analysts under Jean-Philippe Dorp. Credit CDI live Nov 2026; credit stages appear intermittently. Credit stage is the right door, not the CDI.",
       "manual": "",
-      "open_count": 9,
+      "open_count": 10,
       "relevant_count": 1,
-      "total_count": 9,
+      "total_count": 10,
       "tier1_count": 0,
       "last_posting": "",
       "windows": [
@@ -1770,7 +1797,7 @@
       "source": "HTML",
       "status": "ok",
       "http": 200,
-      "count": 9
+      "count": 10
     },
     {
       "firm": "DNCA Finance",
