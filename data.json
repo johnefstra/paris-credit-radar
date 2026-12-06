@@ -4,11 +4,11 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-05T14:26:37.681162+00:00",
-  "today": "2026-12-05",
+  "generated_at": "2026-12-06T14:28:40.038797+00:00",
+  "today": "2026-12-06",
   "counts": {
     "total": 25,
-    "new": 1,
+    "new": 0,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
@@ -342,7 +342,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-05",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "ofi",
