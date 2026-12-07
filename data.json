@@ -4,15 +4,15 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-06T14:28:40.038797+00:00",
-  "today": "2026-12-06",
+  "generated_at": "2026-12-07T17:08:14.360918+00:00",
+  "today": "2026-12-07",
   "counts": {
-    "total": 25,
-    "new": 0,
+    "total": 22,
+    "new": 1,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
-    "excluded": 11
+    "excluded": 8
   },
   "offers": [
     {
@@ -375,14 +375,14 @@
       "firm_slug": "tikehau",
       "firm": "Tikehau Capital",
       "title": "Internship - M&A and Strategic Development (H/F) - January 2027",
-      "url": "https://fyntraq.io/offers/internship-m-and-a-and-strategic-development-january-2027-tikehau-capital-paris-86c28a9a3dd508778b68978cefe24c20f8be42ac821fb59ffa4c7329a6efce20",
+      "url": "https://fyntraq.io/offers/internship-m-and-a-and-strategic-development-january-2027-tikehau-capital-paris-53b33e670dd3aba86b61efef19f0366a3aabd7f129b59a4be11a07fb645e327a",
       "source": "Fyntraq",
       "contract": "Internship",
       "published": "2026-08-10",
       "closed": "",
       "location": "Paris, France",
       "status": "open",
-      "id": "f76ca14391d9e679",
+      "id": "874276bb9b64c445",
       "seat": "other",
       "lane": "other",
       "sell_side": false,
@@ -395,8 +395,8 @@
         "Start window: January–March 2027 — before your April target.",
         "French required — a real filter at A2."
       ],
-      "first_seen": "2026-11-22",
-      "is_new": false
+      "first_seen": "2026-12-07",
+      "is_new": true
     },
     {
       "firm_slug": "tikehau",
@@ -700,35 +700,6 @@
         "Operations / PM assistant: transaction monitoring, KYC, reporting.",
         "Start date not stated — verify before applying.",
         "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ellipsis",
-      "firm": "Kepler Cheuvreux (sell-side)",
-      "title": "INTERNSHIP - CREDIT RESEARCH SELL SIDE - PARIS",
-      "url": "https://keplercheuvreux.teamtailor.com/jobs/8623232-internship-credit-research-sell-side-paris",
-      "source": "Teamtailor RSS",
-      "contract": "Internship",
-      "published": "2026-10-27",
-      "closed": "",
-      "location": "Paris",
-      "status": "open",
-      "sell_side": true,
-      "id": "7011e55f40d20a6f",
-      "seat": "research",
-      "lane": "credit",
-      "language": "Unknown",
-      "start_bucket": "unknown",
-      "eligible": false,
-      "score": 46,
-      "tier": "excluded",
-      "reasons": [
-        "Sell-side research — excluded by your mandate.",
-        "Research pool: credit/ESG research support, not the decision room.",
-        "Lane: credit.",
-        "Start date not stated — verify before applying."
       ],
       "first_seen": "2026-11-22",
       "is_new": false
@@ -1208,33 +1179,6 @@
       "is_new": false
     },
     {
-      "firm_slug": "ellipsis",
-      "firm": "Kepler Cheuvreux (sell-side)",
-      "title": "INTERNSHIP - FULL-STACK DEVELOPER - FRONT OFFICE - NYON",
-      "url": "https://keplercheuvreux.teamtailor.com/jobs/8753055-internship-full-stack-developer-front-office-nyon",
-      "source": "Teamtailor RSS",
-      "contract": "Internship",
-      "published": "2026-11-17",
-      "closed": "",
-      "location": "Nyon",
-      "status": "open",
-      "sell_side": true,
-      "id": "d19b278c47c80442",
-      "seat": "other",
-      "lane": "other",
-      "language": "Unknown",
-      "start_bucket": "unknown",
-      "eligible": false,
-      "score": 26,
-      "tier": "excluded",
-      "reasons": [
-        "Sell-side research — excluded by your mandate.",
-        "Start date not stated — verify before applying."
-      ],
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
       "firm_slug": "ofi",
       "firm": "OFI Invest Asset Management",
       "title": "Ofi Invest Real Estate : Contrôleur financier H/F",
@@ -1317,34 +1261,6 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ellipsis",
-      "firm": "Kepler Cheuvreux (sell-side)",
-      "title": "STAGE - PRODUITS STRUCTURÉS - SALES & MARKETING - PARIS",
-      "url": "https://keplercheuvreux.teamtailor.com/jobs/8773678-stage-produits-structures-sales-marketing-paris",
-      "source": "Teamtailor RSS",
-      "contract": "Internship",
-      "published": "2026-11-20",
-      "closed": "",
-      "location": "Paris",
-      "status": "open",
-      "sell_side": true,
-      "id": "22c3e30361405f91",
-      "seat": "product",
-      "lane": "other",
-      "language": "Unknown",
-      "start_bucket": "unknown",
-      "eligible": false,
-      "score": 22,
-      "tier": "excluded",
-      "reasons": [
-        "Sell-side research — excluded by your mandate.",
-        "Product / RFP / marketing: distribution, not investment.",
-        "Start date not stated — verify before applying."
-      ],
-      "first_seen": "2026-11-22",
       "is_new": false
     }
   ],
@@ -1797,7 +1713,7 @@
       "source": "HTML",
       "status": "ok",
       "http": 200,
-      "count": 10
+      "count": 11
     },
     {
       "firm": "DNCA Finance",
@@ -1832,7 +1748,7 @@
       "source": "Teamtailor RSS",
       "status": "ok",
       "http": 200,
-      "count": 3
+      "count": 0
     }
   ]
 }
