@@ -4,15 +4,15 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-08T16:49:11.754460+00:00",
-  "today": "2026-12-08",
+  "generated_at": "2026-12-09T19:02:24.644053+00:00",
+  "today": "2026-12-09",
   "counts": {
-    "total": 22,
-    "new": 1,
+    "total": 25,
+    "new": 3,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
-    "excluded": 8
+    "excluded": 10
   },
   "offers": [
     {
@@ -396,7 +396,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-08",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "tikehau",
@@ -703,6 +703,34 @@
       ],
       "first_seen": "2026-11-22",
       "is_new": false
+    },
+    {
+      "firm_slug": "ellipsis",
+      "firm": "Ellipsis Asset Management",
+      "title": "JUNIOR COMPLIANCE OFFICER - PARIS",
+      "url": "https://keplercheuvreux.teamtailor.com/jobs/8862959-junior-compliance-officer-paris",
+      "source": "Teamtailor RSS",
+      "contract": "Full-time",
+      "published": "2026-12-09",
+      "closed": "",
+      "location": "Paris",
+      "status": "open",
+      "sell_side": false,
+      "id": "c5548aab046303d0",
+      "seat": "ops",
+      "lane": "other",
+      "language": "Unknown",
+      "start_bucket": "unknown",
+      "eligible": false,
+      "score": 24,
+      "tier": "not_eligible",
+      "reasons": [
+        "Full-time / CDI — not eligible for a stage.",
+        "Operations / PM assistant: transaction monitoring, KYC, reporting.",
+        "Start date not stated — verify before applying."
+      ],
+      "first_seen": "2026-12-09",
+      "is_new": true
     },
     {
       "firm_slug": "eiffel",
@@ -1179,6 +1207,62 @@
       "is_new": false
     },
     {
+      "firm_slug": "ellipsis",
+      "firm": "Kepler Cheuvreux (sell-side)",
+      "title": "JUNIOR LEGAL - MADRID / PARIS / NYON",
+      "url": "https://keplercheuvreux.teamtailor.com/jobs/8851621-junior-legal-madrid-paris-nyon",
+      "source": "Teamtailor RSS",
+      "contract": "Full-time",
+      "published": "2026-12-07",
+      "closed": "",
+      "location": "Paris",
+      "status": "open",
+      "sell_side": true,
+      "id": "23ced2d4819f3bd8",
+      "seat": "other",
+      "lane": "other",
+      "language": "Unknown",
+      "start_bucket": "unknown",
+      "eligible": false,
+      "score": 26,
+      "tier": "excluded",
+      "reasons": [
+        "Sell-side research — excluded by your mandate.",
+        "Full-time / CDI — not eligible for a stage.",
+        "Start date not stated — verify before applying."
+      ],
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
+    {
+      "firm_slug": "ellipsis",
+      "firm": "Kepler Cheuvreux (sell-side)",
+      "title": "LEGAL COUNSEL ASSET MANAGEMENT - PARIS or NYON",
+      "url": "https://keplercheuvreux.teamtailor.com/jobs/8853632-legal-counsel-asset-management-paris-or-nyon",
+      "source": "Teamtailor RSS",
+      "contract": "Full-time",
+      "published": "2026-12-08",
+      "closed": "",
+      "location": "Paris",
+      "status": "open",
+      "sell_side": true,
+      "id": "370558327956f175",
+      "seat": "other",
+      "lane": "other",
+      "language": "Unknown",
+      "start_bucket": "unknown",
+      "eligible": false,
+      "score": 26,
+      "tier": "excluded",
+      "reasons": [
+        "Sell-side research — excluded by your mandate.",
+        "Full-time / CDI — not eligible for a stage.",
+        "Start date not stated — verify before applying."
+      ],
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
+    {
       "firm_slug": "ofi",
       "firm": "OFI Invest Asset Management",
       "title": "Ofi Invest Real Estate : Contrôleur financier H/F",
@@ -1646,11 +1730,11 @@
       "direct": false,
       "notes": "Convertible and credit specialist, ~€11.6bn, 25 staff Paris/Geneva/Milan. High fit, lower conversion. Kepler sell-side research roles are excluded.",
       "manual": "",
-      "open_count": 0,
+      "open_count": 1,
       "relevant_count": 0,
-      "total_count": 0,
+      "total_count": 1,
       "tier1_count": 0,
-      "last_posting": "",
+      "last_posting": "2026-12-09",
       "windows": [
         {
           "label": "Rolling — check monthly",
@@ -1748,7 +1832,7 @@
       "source": "Teamtailor RSS",
       "status": "ok",
       "http": 200,
-      "count": 0
+      "count": 3
     }
   ]
 }
