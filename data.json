@@ -4,11 +4,11 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-09T19:02:24.644053+00:00",
-  "today": "2026-12-09",
+  "generated_at": "2026-12-10T20:59:33.724232+00:00",
+  "today": "2026-12-10",
   "counts": {
-    "total": 25,
-    "new": 3,
+    "total": 24,
+    "new": 0,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
@@ -374,33 +374,6 @@
     {
       "firm_slug": "tikehau",
       "firm": "Tikehau Capital",
-      "title": "Internship - M&A and Strategic Development (H/F) - January 2027",
-      "url": "https://fyntraq.io/offers/internship-m-and-a-and-strategic-development-january-2027-tikehau-capital-paris-linkedin_4489649090",
-      "source": "Fyntraq",
-      "contract": "Internship",
-      "published": "2026-08-10",
-      "closed": "",
-      "location": "Paris, France",
-      "status": "open",
-      "id": "ced2c7c5c6d34683",
-      "seat": "other",
-      "lane": "other",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "jan_mar_2027",
-      "eligible": true,
-      "score": 38,
-      "tier": "fallback",
-      "reasons": [
-        "Start window: January–March 2027 — before your April target.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-12-08",
-      "is_new": false
-    },
-    {
-      "firm_slug": "tikehau",
-      "firm": "Tikehau Capital",
       "title": "Internship - Benelux Investment Team - January 2027",
       "url": "https://fyntraq.io/companies/tikehau-capital",
       "source": "Fyntraq",
@@ -730,7 +703,7 @@
         "Start date not stated — verify before applying."
       ],
       "first_seen": "2026-12-09",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "eiffel",
@@ -896,34 +869,6 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "firm_slug": "tikehau",
-      "firm": "Tikehau Capital",
-      "title": "Internship - Private Debt Analyst (H/F) - January 2027",
-      "url": "https://fyntraq.io/companies/tikehau-capital",
-      "source": "Fyntraq",
-      "contract": "Internship",
-      "published": "2026-08-10",
-      "closed": "2026-10-20",
-      "location": "Paris",
-      "status": "closed",
-      "id": "f80f996bab91c6c6",
-      "seat": "other",
-      "lane": "out",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "jan_mar_2027",
-      "eligible": false,
-      "score": 27,
-      "tier": "excluded",
-      "reasons": [
-        "Private credit / PE / real estate / infrastructure — out of scope.",
-        "Start window: January–March 2027 — before your April target.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-11-23",
       "is_new": false
     },
     {
@@ -1126,14 +1071,14 @@
       "firm_slug": "tikehau",
       "firm": "Tikehau Capital",
       "title": "Internship - Private Debt and Private Equity - Frankfurt - January 2027",
-      "url": "https://fyntraq.io/offers/internship-private-debt-and-private-equity-frankfurt-tikehau-capital-new-york-d026af9b0ff9418e9aa9fa4191871f953323802636683c8a4a85a37885816236",
+      "url": "https://fyntraq.io/offers/internship-private-debt-and-private-equity-frankfurt-tikehau-capital-frankfurt-b0d6b0c7c449ce7705dffdb0adc34c5adcf29db6ea17c16f97a4df5e90dc3c85",
       "source": "Fyntraq",
       "contract": "Internship",
       "published": "2026-10-29",
       "closed": "",
-      "location": "New York, United States",
+      "location": "Frankfurt, Germany",
       "status": "open",
-      "id": "f61223909275bfca",
+      "id": "443ea3b7a05d7818",
       "seat": "other",
       "lane": "out",
       "sell_side": false,
@@ -1147,7 +1092,7 @@
         "Start window: January–March 2027 — before your April target.",
         "French required — a real filter at A2."
       ],
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-11-22",
       "is_new": false
     },
     {
@@ -1232,7 +1177,7 @@
         "Start date not stated — verify before applying."
       ],
       "first_seen": "2026-12-09",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "ellipsis",
@@ -1260,7 +1205,7 @@
         "Start date not stated — verify before applying."
       ],
       "first_seen": "2026-12-09",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "ofi",
@@ -1525,9 +1470,9 @@
       "direct": false,
       "notes": "Large platform, but the internship flow is private debt, private equity, real estate and risk. Credit research Jan 2027 is a research pool, not an investor seat. Out of lane for this search.",
       "manual": "",
-      "open_count": 10,
+      "open_count": 9,
       "relevant_count": 2,
-      "total_count": 20,
+      "total_count": 18,
       "tier1_count": 0,
       "last_posting": "2026-12-01",
       "windows": [
@@ -1809,8 +1754,8 @@
     {
       "firm": "DNCA Finance",
       "source": "HTML",
-      "status": "ok",
-      "http": 200,
+      "status": "error",
+      "error": "<urlopen error timed out>",
       "count": 0
     },
     {
@@ -1825,7 +1770,7 @@
       "source": "Fyntraq",
       "status": "ok",
       "http": 200,
-      "count": 21
+      "count": 19
     },
     {
       "firm": "Ellipsis Asset Management (Kepler Cheuvreux)",
