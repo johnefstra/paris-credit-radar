@@ -4,11 +4,11 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-10T20:59:33.724232+00:00",
-  "today": "2026-12-10",
+  "generated_at": "2026-12-11T22:02:32.335881+00:00",
+  "today": "2026-12-11",
   "counts": {
-    "total": 24,
-    "new": 0,
+    "total": 27,
+    "new": 4,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
@@ -372,6 +372,87 @@
       "is_new": false
     },
     {
+      "firm_slug": "ofi",
+      "firm": "OFI Invest Asset Management",
+      "title": "Stage Chargé(e) de connaissance clients (F/H)",
+      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
+      "source": "OFI HTML",
+      "contract": "Stage",
+      "published": "",
+      "closed": "",
+      "location": "Issy-les-Moulineaux",
+      "status": "open",
+      "id": "18627e0197b77800",
+      "seat": "other",
+      "lane": "other",
+      "sell_side": false,
+      "language": "French required",
+      "start_bucket": "unknown",
+      "eligible": true,
+      "score": 38,
+      "tier": "fallback",
+      "reasons": [
+        "Start date not stated — verify before applying.",
+        "French required — a real filter at A2."
+      ],
+      "first_seen": "2026-12-11",
+      "is_new": true
+    },
+    {
+      "firm_slug": "ofi",
+      "firm": "OFI Invest Asset Management",
+      "title": "Stage Chargé(e) de Relation et Service Clients (F/H)",
+      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
+      "source": "OFI HTML",
+      "contract": "Stage",
+      "published": "",
+      "closed": "",
+      "location": "Issy-les-Moulineaux",
+      "status": "open",
+      "id": "6eae9d7692eec6b8",
+      "seat": "other",
+      "lane": "other",
+      "sell_side": false,
+      "language": "French required",
+      "start_bucket": "unknown",
+      "eligible": true,
+      "score": 38,
+      "tier": "fallback",
+      "reasons": [
+        "Start date not stated — verify before applying.",
+        "French required — a real filter at A2."
+      ],
+      "first_seen": "2026-12-11",
+      "is_new": true
+    },
+    {
+      "firm_slug": "ofi",
+      "firm": "OFI Invest Asset Management",
+      "title": "Chargé de marque employeur et communication interne- stage de 6 mois (F/H)",
+      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
+      "source": "OFI HTML",
+      "contract": "Stage",
+      "published": "",
+      "closed": "",
+      "location": "Issy-les-Moulineaux",
+      "status": "open",
+      "id": "402fd3b4dd9238d8",
+      "seat": "other",
+      "lane": "other",
+      "sell_side": false,
+      "language": "French required",
+      "start_bucket": "unknown",
+      "eligible": true,
+      "score": 38,
+      "tier": "fallback",
+      "reasons": [
+        "Start date not stated — verify before applying.",
+        "French required — a real filter at A2."
+      ],
+      "first_seen": "2026-12-11",
+      "is_new": true
+    },
+    {
       "firm_slug": "tikehau",
       "firm": "Tikehau Capital",
       "title": "Internship - Benelux Investment Team - January 2027",
@@ -451,6 +532,33 @@
       ],
       "first_seen": "2026-11-23",
       "is_new": false
+    },
+    {
+      "firm_slug": "tikehau",
+      "firm": "Tikehau Capital",
+      "title": "Internship - M&A and Strategic Development (H/F) - January 2027",
+      "url": "https://fyntraq.io/companies/tikehau-capital",
+      "source": "Fyntraq",
+      "contract": "Internship",
+      "published": "2026-11-10",
+      "closed": "2026-12-11",
+      "location": "Paris",
+      "status": "closed",
+      "id": "1e5097d6770d8bb4",
+      "seat": "other",
+      "lane": "other",
+      "sell_side": false,
+      "language": "French required",
+      "start_bucket": "jan_mar_2027",
+      "eligible": true,
+      "score": 38,
+      "tier": "fallback",
+      "reasons": [
+        "Start window: January–March 2027 — before your April target.",
+        "French required — a real filter at A2."
+      ],
+      "first_seen": "2026-12-11",
+      "is_new": true
     },
     {
       "firm_slug": "tikehau",
@@ -874,34 +982,6 @@
     {
       "firm_slug": "tikehau",
       "firm": "Tikehau Capital",
-      "title": "Internship - Private Debt Milan - January 2027",
-      "url": "https://fyntraq.io/companies/tikehau-capital",
-      "source": "Fyntraq",
-      "contract": "Internship",
-      "published": "2026-09-09",
-      "closed": "2026-10-25",
-      "location": "Milan",
-      "status": "closed",
-      "id": "0b37427ffa158324",
-      "seat": "other",
-      "lane": "out",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "jan_mar_2027",
-      "eligible": false,
-      "score": 27,
-      "tier": "excluded",
-      "reasons": [
-        "Private credit / PE / real estate / infrastructure — out of scope.",
-        "Start window: January–March 2027 — before your April target.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "firm_slug": "tikehau",
-      "firm": "Tikehau Capital",
       "title": "Internship - Private Debt - Jan 2027",
       "url": "https://fyntraq.io/offers/internship-private-debt-jan-2027-tikehau-capital-singapore-0fc65a058b5a0e02dcea5dc509009cf36067358ed77df44d99c682c06c592e52",
       "source": "Fyntraq",
@@ -1071,14 +1151,14 @@
       "firm_slug": "tikehau",
       "firm": "Tikehau Capital",
       "title": "Internship - Private Debt and Private Equity - Frankfurt - January 2027",
-      "url": "https://fyntraq.io/offers/internship-private-debt-and-private-equity-frankfurt-tikehau-capital-frankfurt-b0d6b0c7c449ce7705dffdb0adc34c5adcf29db6ea17c16f97a4df5e90dc3c85",
+      "url": "https://fyntraq.io/offers/internship-private-debt-and-private-equity-frankfurt-tikehau-capital-frankfurt-linkedin_4484941887",
       "source": "Fyntraq",
       "contract": "Internship",
       "published": "2026-10-29",
       "closed": "",
       "location": "Frankfurt, Germany",
       "status": "open",
-      "id": "443ea3b7a05d7818",
+      "id": "5265cf0364c1daaf",
       "seat": "other",
       "lane": "out",
       "sell_side": false,
@@ -1092,8 +1172,8 @@
         "Start window: January–March 2027 — before your April target.",
         "French required — a real filter at A2."
       ],
-      "first_seen": "2026-11-22",
-      "is_new": false
+      "first_seen": "2026-12-11",
+      "is_new": true
     },
     {
       "firm_slug": "tikehau",
@@ -1380,9 +1460,9 @@
       "direct": false,
       "notes": "15 credit analysts under Jean-Philippe Dorp. Credit CDI live Nov 2026; credit stages appear intermittently. Credit stage is the right door, not the CDI.",
       "manual": "",
-      "open_count": 10,
+      "open_count": 13,
       "relevant_count": 1,
-      "total_count": 10,
+      "total_count": 13,
       "tier1_count": 0,
       "last_posting": "",
       "windows": [
@@ -1742,7 +1822,7 @@
       "source": "HTML",
       "status": "ok",
       "http": 200,
-      "count": 11
+      "count": 14
     },
     {
       "firm": "DNCA Finance",
@@ -1754,8 +1834,8 @@
     {
       "firm": "DNCA Finance",
       "source": "HTML",
-      "status": "error",
-      "error": "<urlopen error timed out>",
+      "status": "ok",
+      "http": 200,
       "count": 0
     },
     {
