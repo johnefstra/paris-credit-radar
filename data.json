@@ -4,15 +4,15 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-11T22:02:32.335881+00:00",
-  "today": "2026-12-11",
+  "generated_at": "2026-12-12T20:51:03.317017+00:00",
+  "today": "2026-12-12",
   "counts": {
     "total": 27,
-    "new": 4,
+    "new": 1,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
-    "excluded": 10
+    "excluded": 11
   },
   "offers": [
     {
@@ -396,7 +396,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-11",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "ofi",
@@ -423,7 +423,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-11",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "ofi",
@@ -450,7 +450,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-11",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "tikehau",
@@ -558,20 +558,20 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-11",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "tikehau",
       "firm": "Tikehau Capital",
       "title": "Internship – Market Risk Analyst (H/F) - January 2027",
-      "url": "https://fyntraq.io/offers/internship-market-risk-analyst-january-2027-tikehau-capital-paris-b2ef23a48c54385d2766580a95293d302cb22cc67d039fbe3c1a322be3e413f6",
+      "url": "https://fyntraq.io/companies/tikehau-capital",
       "source": "Fyntraq",
       "contract": "Internship",
       "published": "2026-10-03",
-      "closed": "",
-      "location": "Paris, France",
-      "status": "open",
-      "id": "0fe0fd46310a9b50",
+      "closed": "2026-12-11",
+      "location": "Paris",
+      "status": "closed",
+      "id": "060b875b780a035d",
       "seat": "ops",
       "lane": "other",
       "sell_side": false,
@@ -585,8 +585,8 @@
         "Start window: January–March 2027 — before your April target.",
         "French required — a real filter at A2."
       ],
-      "first_seen": "2026-11-22",
-      "is_new": false
+      "first_seen": "2026-12-12",
+      "is_new": true
     },
     {
       "firm_slug": "dnca",
@@ -812,6 +812,34 @@
       ],
       "first_seen": "2026-12-09",
       "is_new": false
+    },
+    {
+      "firm_slug": "tikehau",
+      "firm": "Tikehau Capital",
+      "title": "Internship - Private Debt and Private Equity - Frankfurt - April 2027",
+      "url": "https://fyntraq.io/offers/internship-private-debt-and-private-equity-frankfurt-tikehau-capital-new-york-952310cfe2238a5313e6afc6b981b4a8cd224cf5e7b4659940b30218ccb1e9b0",
+      "source": "Fyntraq",
+      "contract": "Internship",
+      "published": "2026-12-10",
+      "closed": "",
+      "location": "New York, United States",
+      "status": "open",
+      "id": "2109220a2205eaa5",
+      "seat": "other",
+      "lane": "out",
+      "sell_side": false,
+      "language": "French required",
+      "start_bucket": "apr_sep_2027",
+      "eligible": false,
+      "score": 42,
+      "tier": "excluded",
+      "reasons": [
+        "Private credit / PE / real estate / infrastructure — out of scope.",
+        "Start window: April–September 2027 — your priority.",
+        "French required — a real filter at A2."
+      ],
+      "first_seen": "2026-12-12",
+      "is_new": true
     },
     {
       "firm_slug": "eiffel",
@@ -1066,34 +1094,6 @@
     {
       "firm_slug": "tikehau",
       "firm": "Tikehau Capital",
-      "title": "Internship - Private Equity (H/F) - Janvier/ Mars 2027",
-      "url": "https://fyntraq.io/companies/tikehau-capital",
-      "source": "Fyntraq",
-      "contract": "Internship",
-      "published": "2026-10-14",
-      "closed": "2026-10-30",
-      "location": "Paris",
-      "status": "closed",
-      "id": "a7b2ce47440b1f6b",
-      "seat": "other",
-      "lane": "out",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "jan_mar_2027",
-      "eligible": false,
-      "score": 27,
-      "tier": "excluded",
-      "reasons": [
-        "Private credit / PE / real estate / infrastructure — out of scope.",
-        "Start window: January–March 2027 — before your April target.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "firm_slug": "tikehau",
-      "firm": "Tikehau Capital",
       "title": "Internship - Real Estate (H/F) - Milan - January 2027",
       "url": "https://fyntraq.io/offers/internship-real-estate-milan-january-2027-tikehau-capital-milan-b2396e0aaac9b2fb59e06510ef88b5e5d1dd6f45070dcd2af67816cef1a6d324",
       "source": "Fyntraq",
@@ -1173,7 +1173,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-11",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "tikehau",
@@ -1554,7 +1554,7 @@
       "relevant_count": 2,
       "total_count": 18,
       "tier1_count": 0,
-      "last_posting": "2026-12-01",
+      "last_posting": "2026-12-10",
       "windows": [
         {
           "label": "January 2028 intake",
@@ -1850,7 +1850,7 @@
       "source": "Fyntraq",
       "status": "ok",
       "http": 200,
-      "count": 19
+      "count": 20
     },
     {
       "firm": "Ellipsis Asset Management (Kepler Cheuvreux)",
