@@ -4,11 +4,11 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-12T20:51:03.317017+00:00",
-  "today": "2026-12-12",
+  "generated_at": "2026-12-13T19:59:39.040023+00:00",
+  "today": "2026-12-13",
   "counts": {
     "total": 27,
-    "new": 1,
+    "new": 0,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
@@ -586,7 +586,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "dnca",
@@ -839,7 +839,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "eiffel",
