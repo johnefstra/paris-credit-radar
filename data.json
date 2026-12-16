@@ -4,8 +4,8 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-14T22:49:19.646362+00:00",
-  "today": "2026-12-14",
+  "generated_at": "2026-12-16T01:18:00.866425+00:00",
+  "today": "2026-12-16",
   "counts": {
     "total": 25,
     "new": 0,
@@ -1006,7 +1006,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-14",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "tikehau",
