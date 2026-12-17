@@ -4,10 +4,10 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-16T16:02:17.059936+00:00",
-  "today": "2026-12-16",
+  "generated_at": "2026-12-17T11:44:20.013537+00:00",
+  "today": "2026-12-17",
   "counts": {
-    "total": 25,
+    "total": 23,
     "new": 0,
     "tier1": 0,
     "tier2": 0,
@@ -401,33 +401,6 @@
     {
       "firm_slug": "ofi",
       "firm": "OFI Invest Asset Management",
-      "title": "Stage Chargé(e) de Relation et Service Clients (F/H)",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "Stage",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "6eae9d7692eec6b8",
-      "seat": "other",
-      "lane": "other",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": true,
-      "score": 38,
-      "tier": "fallback",
-      "reasons": [
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-12-11",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
       "title": "Chargé de marque employeur et communication interne- stage de 6 mois (F/H)",
       "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
       "source": "OFI HTML",
@@ -619,14 +592,14 @@
       "firm_slug": "montpensier",
       "firm": "Montpensier Arbevel",
       "title": "Stage Commercial Chargée Investor Realtions",
-      "url": "https://fyntraq.io/offers/stage-commercial-chargee-investor-realtions-montpensier-arbevel-paris-735c56f78b34730e2208cacfc4aee2a538cd80587df72f6815356d00e862959d",
+      "url": "https://fyntraq.io/companies/montpensier-arbevel",
       "source": "Fyntraq",
       "contract": "Internship",
       "published": "2026-11-16",
-      "closed": "",
-      "location": "Paris, France",
-      "status": "open",
-      "id": "51c37dcbc872de11",
+      "closed": "2026-12-17",
+      "location": "Paris",
+      "status": "closed",
+      "id": "20ef2a9813aeddbd",
       "seat": "product",
       "lane": "other",
       "sell_side": false,
@@ -640,8 +613,8 @@
         "Start date not stated — verify before applying.",
         "French required — a real filter at A2."
       ],
-      "first_seen": "2026-11-22",
-      "is_new": false
+      "first_seen": "2026-12-17",
+      "is_new": true
     },
     {
       "firm_slug": "ofi",
@@ -1405,9 +1378,9 @@
       "direct": false,
       "notes": "15 credit analysts under Jean-Philippe Dorp. Credit CDI live Nov 2026; credit stages appear intermittently. Credit stage is the right door, not the CDI.",
       "manual": "",
-      "open_count": 13,
+      "open_count": 12,
       "relevant_count": 1,
-      "total_count": 13,
+      "total_count": 12,
       "tier1_count": 0,
       "last_posting": "",
       "windows": [
@@ -1463,7 +1436,7 @@
       "direct": false,
       "notes": "HY + convertibles team; annual January credit intern. Private-debt internship closed 16 Nov 2026. For April 2027, ask off-cycle; otherwise target January 2028.",
       "manual": "",
-      "open_count": 1,
+      "open_count": 0,
       "relevant_count": 0,
       "total_count": 2,
       "tier1_count": 0,
@@ -1767,7 +1740,7 @@
       "source": "HTML",
       "status": "ok",
       "http": 200,
-      "count": 14
+      "count": 13
     },
     {
       "firm": "DNCA Finance",
