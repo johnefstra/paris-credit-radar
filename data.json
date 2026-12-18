@@ -4,11 +4,11 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-17T11:44:20.013537+00:00",
-  "today": "2026-12-17",
+  "generated_at": "2026-12-18T11:25:01.085466+00:00",
+  "today": "2026-12-18",
   "counts": {
-    "total": 23,
-    "new": 0,
+    "total": 24,
+    "new": 1,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
@@ -426,6 +426,33 @@
       "is_new": false
     },
     {
+      "firm_slug": "ofi",
+      "firm": "OFI Invest Asset Management",
+      "title": "Analyste projets stratégiques -stage 6 mois (F/H)",
+      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
+      "source": "OFI HTML",
+      "contract": "Stage",
+      "published": "",
+      "closed": "",
+      "location": "Issy-les-Moulineaux",
+      "status": "open",
+      "id": "d2a817e8cf98aab5",
+      "seat": "other",
+      "lane": "other",
+      "sell_side": false,
+      "language": "French required",
+      "start_bucket": "unknown",
+      "eligible": true,
+      "score": 38,
+      "tier": "fallback",
+      "reasons": [
+        "Start date not stated — verify before applying.",
+        "French required — a real filter at A2."
+      ],
+      "first_seen": "2026-12-18",
+      "is_new": true
+    },
+    {
       "firm_slug": "tikehau",
       "firm": "Tikehau Capital",
       "title": "Internship - Benelux Investment Team - January 2027",
@@ -614,7 +641,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-17",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "ofi",
@@ -1378,9 +1405,9 @@
       "direct": false,
       "notes": "15 credit analysts under Jean-Philippe Dorp. Credit CDI live Nov 2026; credit stages appear intermittently. Credit stage is the right door, not the CDI.",
       "manual": "",
-      "open_count": 12,
+      "open_count": 13,
       "relevant_count": 1,
-      "total_count": 12,
+      "total_count": 13,
       "tier1_count": 0,
       "last_posting": "",
       "windows": [
@@ -1740,7 +1767,7 @@
       "source": "HTML",
       "status": "ok",
       "http": 200,
-      "count": 13
+      "count": 14
     },
     {
       "firm": "DNCA Finance",
