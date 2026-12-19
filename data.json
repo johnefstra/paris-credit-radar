@@ -4,11 +4,11 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-18T11:25:01.085466+00:00",
-  "today": "2026-12-18",
+  "generated_at": "2026-12-19T10:53:02.311726+00:00",
+  "today": "2026-12-19",
   "counts": {
     "total": 24,
-    "new": 1,
+    "new": 0,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
@@ -450,7 +450,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-18",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "tikehau",
@@ -1779,8 +1779,8 @@
     {
       "firm": "DNCA Finance",
       "source": "HTML",
-      "status": "ok",
-      "http": 200,
+      "status": "error",
+      "error": "<urlopen error timed out>",
       "count": 0
     },
     {
