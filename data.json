@@ -4,8 +4,8 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-19T10:53:02.311726+00:00",
-  "today": "2026-12-19",
+  "generated_at": "2026-12-20T10:53:43.466557+00:00",
+  "today": "2026-12-20",
   "counts": {
     "total": 24,
     "new": 0,
@@ -1779,8 +1779,8 @@
     {
       "firm": "DNCA Finance",
       "source": "HTML",
-      "status": "error",
-      "error": "<urlopen error timed out>",
+      "status": "ok",
+      "http": 200,
       "count": 0
     },
     {
