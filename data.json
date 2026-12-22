@@ -4,15 +4,15 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-21T13:06:20.332426+00:00",
-  "today": "2026-12-21",
+  "generated_at": "2026-12-22T12:45:52.310364+00:00",
+  "today": "2026-12-22",
   "counts": {
     "total": 23,
-    "new": 0,
+    "new": 1,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
-    "excluded": 9
+    "excluded": 10
   },
   "offers": [
     {
@@ -342,33 +342,6 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-01",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Stage Chargé(e) de connaissance clients (F/H)",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "Stage",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "18627e0197b77800",
-      "seat": "other",
-      "lane": "other",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": true,
-      "score": 38,
-      "tier": "fallback",
-      "reasons": [
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-12-11",
       "is_new": false
     },
     {
@@ -1289,6 +1262,35 @@
       ],
       "first_seen": "2026-11-23",
       "is_new": false
+    },
+    {
+      "firm_slug": "ellipsis",
+      "firm": "Kepler Cheuvreux (sell-side)",
+      "title": "NORTH AMERICA ETF SALES / EXECUTION - NEW YORK",
+      "url": "https://keplercheuvreux.teamtailor.com/jobs/8926451-north-america-etf-sales-execution-new-york",
+      "source": "Teamtailor RSS",
+      "contract": "Full-time",
+      "published": "2026-12-21",
+      "closed": "",
+      "location": "Paris",
+      "status": "open",
+      "sell_side": true,
+      "id": "ba2778685b6688fe",
+      "seat": "product",
+      "lane": "other",
+      "language": "Unknown",
+      "start_bucket": "unknown",
+      "eligible": false,
+      "score": 22,
+      "tier": "excluded",
+      "reasons": [
+        "Sell-side research — excluded by your mandate.",
+        "Full-time / CDI — not eligible for a stage.",
+        "Product / RFP / marketing: distribution, not investment.",
+        "Start date not stated — verify before applying."
+      ],
+      "first_seen": "2026-12-22",
+      "is_new": true
     }
   ],
   "firms": [
@@ -1378,9 +1380,9 @@
       "direct": false,
       "notes": "15 credit analysts under Jean-Philippe Dorp. Credit CDI live Nov 2026; credit stages appear intermittently. Credit stage is the right door, not the CDI.",
       "manual": "",
-      "open_count": 12,
+      "open_count": 11,
       "relevant_count": 1,
-      "total_count": 12,
+      "total_count": 11,
       "tier1_count": 0,
       "last_posting": "",
       "windows": [
@@ -1740,7 +1742,7 @@
       "source": "HTML",
       "status": "ok",
       "http": 200,
-      "count": 13
+      "count": 12
     },
     {
       "firm": "DNCA Finance",
@@ -1775,7 +1777,7 @@
       "source": "Teamtailor RSS",
       "status": "ok",
       "http": 200,
-      "count": 3
+      "count": 4
     }
   ]
 }
