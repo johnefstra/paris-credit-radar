@@ -4,11 +4,11 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-22T12:45:52.310364+00:00",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T12:24:38.535559+00:00",
+  "today": "2026-12-23",
   "counts": {
     "total": 23,
-    "new": 1,
+    "new": 0,
     "tier1": 0,
     "tier2": 0,
     "tier3": 3,
@@ -1290,7 +1290,7 @@
         "Start date not stated — verify before applying."
       ],
       "first_seen": "2026-12-22",
-      "is_new": true
+      "is_new": false
     }
   ],
   "firms": [
