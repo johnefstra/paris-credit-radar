@@ -4,15 +4,15 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-30T12:54:27.052289+00:00",
-  "today": "2026-12-30",
+  "generated_at": "2026-12-31T13:12:40.017672+00:00",
+  "today": "2026-12-31",
   "counts": {
-    "total": 23,
-    "new": 0,
+    "total": 14,
+    "new": 2,
     "tier1": 0,
     "tier2": 0,
-    "tier3": 3,
-    "excluded": 10
+    "tier3": 2,
+    "excluded": 9
   },
   "offers": [
     {
@@ -129,34 +129,6 @@
       "is_new": false
     },
     {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Stage Analyste ESG",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "Stage",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "129786e1e034d3d5",
-      "seat": "research",
-      "lane": "other",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": true,
-      "score": 44,
-      "tier": "tier3",
-      "reasons": [
-        "Research pool: credit/ESG research support, not the decision room.",
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
       "firm_slug": "tikehau",
       "firm": "Tikehau Capital",
       "title": "Internship - Benelux Investment Team - January / July 2027",
@@ -261,141 +233,6 @@
         "Start date not stated — verify before applying."
       ],
       "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Chargé(e) développement RH (F/H) Stage 6 mois",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "Stage",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "05740841f6dace1a",
-      "seat": "other",
-      "lane": "other",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": true,
-      "score": 38,
-      "tier": "fallback",
-      "reasons": [
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Analyste risques stage 6 mois (F/H)",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "Stage",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "1989615c4e22026e",
-      "seat": "other",
-      "lane": "other",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": true,
-      "score": 38,
-      "tier": "fallback",
-      "reasons": [
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-12-05",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Stage Ingénieur Financier (F/H)",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "Stage",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "530be277a4794624",
-      "seat": "other",
-      "lane": "other",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": true,
-      "score": 38,
-      "tier": "fallback",
-      "reasons": [
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-12-01",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Chargé de marque employeur et communication interne- stage de 6 mois (F/H)",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "Stage",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "402fd3b4dd9238d8",
-      "seat": "other",
-      "lane": "other",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": true,
-      "score": 38,
-      "tier": "fallback",
-      "reasons": [
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-12-11",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Analyste projets stratégiques -stage 6 mois (F/H)",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "Stage",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "d2a817e8cf98aab5",
-      "seat": "other",
-      "lane": "other",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": true,
-      "score": 38,
-      "tier": "fallback",
-      "reasons": [
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-12-18",
       "is_new": false
     },
     {
@@ -590,36 +427,6 @@
       "is_new": false
     },
     {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Analyste Crédit (F/H) CDI",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "CDI",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "f1da78a1c002c6d3",
-      "seat": "investor",
-      "lane": "credit",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": false,
-      "score": 73,
-      "tier": "not_eligible",
-      "reasons": [
-        "Full-time / CDI — not eligible for a stage.",
-        "Investor seat: analyst / assistant PM in the decision room.",
-        "Lane: credit.",
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
       "firm_slug": "eiffel",
       "firm": "Eiffel Investment Group",
       "title": "Risks & Operations Analyst - Capital Markets",
@@ -645,34 +452,6 @@
         "Start date not stated — verify before applying."
       ],
       "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Ingénieur Services (F/H)",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "CDI",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "5e2417ca54db2308",
-      "seat": "other",
-      "lane": "other",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": false,
-      "score": 33,
-      "tier": "not_eligible",
-      "reasons": [
-        "Full-time / CDI — not eligible for a stage.",
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-12-01",
       "is_new": false
     },
     {
@@ -759,6 +538,62 @@
       ],
       "first_seen": "2026-12-12",
       "is_new": false
+    },
+    {
+      "firm_slug": "tikehau",
+      "firm": "Tikehau Capital",
+      "title": "Internship - Private Equity (H/F) - September 2027",
+      "url": "https://fyntraq.io/offers/internship-private-equity-september-2027-tikehau-capital-paris-617c02f3375d5ad06bf332e397090cf7074d85e0c0b440f4544d5526b79ed247",
+      "source": "Fyntraq",
+      "contract": "Internship",
+      "published": "2026-12-28",
+      "closed": "",
+      "location": "Paris, France",
+      "status": "open",
+      "id": "114b58c5b12e104c",
+      "seat": "other",
+      "lane": "out",
+      "sell_side": false,
+      "language": "French required",
+      "start_bucket": "apr_sep_2027",
+      "eligible": false,
+      "score": 42,
+      "tier": "excluded",
+      "reasons": [
+        "Private credit / PE / real estate / infrastructure — out of scope.",
+        "Start window: April–September 2027 — your priority.",
+        "French required — a real filter at A2."
+      ],
+      "first_seen": "2026-12-31",
+      "is_new": true
+    },
+    {
+      "firm_slug": "tikehau",
+      "firm": "Tikehau Capital",
+      "title": "Internship - Private Equity (H/F) - July 2027",
+      "url": "https://fyntraq.io/offers/internship-private-equity-july-2027-tikehau-capital-paris-029b33737a89706e93a8acf29c96f8c6c22636265450753ea537fb4129e13e0b",
+      "source": "Fyntraq",
+      "contract": "Internship",
+      "published": "2026-12-28",
+      "closed": "",
+      "location": "Paris, France",
+      "status": "open",
+      "id": "4453ae9d3c7ae27c",
+      "seat": "other",
+      "lane": "out",
+      "sell_side": false,
+      "language": "French required",
+      "start_bucket": "apr_sep_2027",
+      "eligible": false,
+      "score": 42,
+      "tier": "excluded",
+      "reasons": [
+        "Private credit / PE / real estate / infrastructure — out of scope.",
+        "Start window: April–September 2027 — your priority.",
+        "French required — a real filter at A2."
+      ],
+      "first_seen": "2026-12-31",
+      "is_new": true
     },
     {
       "firm_slug": "eiffel",
@@ -866,64 +701,6 @@
         "Start date not stated — verify before applying."
       ],
       "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Ofi Invest Real Estate: Chargé(e) Business Developpement Immobilier (H/F)",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "CDI",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "2339a478a98d94dd",
-      "seat": "other",
-      "lane": "out",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": false,
-      "score": 27,
-      "tier": "excluded",
-      "reasons": [
-        "Private credit / PE / real estate / infrastructure — out of scope.",
-        "Full-time / CDI — not eligible for a stage.",
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Ofi Invest Real Estate : Chargé(e) Innovation (H/F)",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "CDI",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "cf04b759e04b7b42",
-      "seat": "other",
-      "lane": "out",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": false,
-      "score": 27,
-      "tier": "excluded",
-      "reasons": [
-        "Private credit / PE / real estate / infrastructure — out of scope.",
-        "Full-time / CDI — not eligible for a stage.",
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-11-22",
       "is_new": false
     },
     {
@@ -1179,36 +956,6 @@
       "is_new": false
     },
     {
-      "firm_slug": "ofi",
-      "firm": "OFI Invest Asset Management",
-      "title": "Ofi Invest Real Estate : Contrôleur financier H/F",
-      "url": "https://www.ofi-invest.com/fr/carriere/nos-offres",
-      "source": "OFI HTML",
-      "contract": "CDI",
-      "published": "",
-      "closed": "",
-      "location": "Issy-les-Moulineaux",
-      "status": "open",
-      "id": "7a12a66fa5c6505b",
-      "seat": "ops",
-      "lane": "out",
-      "sell_side": false,
-      "language": "French required",
-      "start_bucket": "unknown",
-      "eligible": false,
-      "score": 25,
-      "tier": "excluded",
-      "reasons": [
-        "Private credit / PE / real estate / infrastructure — out of scope.",
-        "Full-time / CDI — not eligible for a stage.",
-        "Operations / PM assistant: transaction monitoring, KYC, reporting.",
-        "Start date not stated — verify before applying.",
-        "French required — a real filter at A2."
-      ],
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
       "firm_slug": "eiffel",
       "firm": "Eiffel Investment Group",
       "title": "Analyste Dette Privée - juillet 2026",
@@ -1380,9 +1127,9 @@
       "direct": false,
       "notes": "15 credit analysts under Jean-Philippe Dorp. Credit CDI live Nov 2026; credit stages appear intermittently. Credit stage is the right door, not the CDI.",
       "manual": "",
-      "open_count": 11,
-      "relevant_count": 1,
-      "total_count": 11,
+      "open_count": 0,
+      "relevant_count": 0,
+      "total_count": 0,
       "tier1_count": 0,
       "last_posting": "",
       "windows": [
@@ -1470,11 +1217,11 @@
       "direct": false,
       "notes": "Large platform, but the internship flow is private debt, private equity, real estate and risk. Credit research Jan 2027 is a research pool, not an investor seat. Out of lane for this search.",
       "manual": "",
-      "open_count": 7,
+      "open_count": 9,
       "relevant_count": 2,
-      "total_count": 16,
+      "total_count": 18,
       "tier1_count": 0,
-      "last_posting": "2026-12-10",
+      "last_posting": "2026-12-28",
       "windows": [
         {
           "label": "January 2028 intake",
@@ -1742,7 +1489,7 @@
       "source": "HTML",
       "status": "ok",
       "http": 200,
-      "count": 12
+      "count": 0
     },
     {
       "firm": "DNCA Finance",
@@ -1770,7 +1517,7 @@
       "source": "Fyntraq",
       "status": "ok",
       "http": 200,
-      "count": 18
+      "count": 20
     },
     {
       "firm": "Ellipsis Asset Management (Kepler Cheuvreux)",
