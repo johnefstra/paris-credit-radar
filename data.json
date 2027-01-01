@@ -4,11 +4,11 @@
     "subtitle": "Buy-side credit, high yield and convertibles · Paris / IDF · April 2027 or later",
     "timezone": "Europe/Paris"
   },
-  "generated_at": "2026-12-31T13:12:40.017672+00:00",
-  "today": "2026-12-31",
+  "generated_at": "2027-01-01T13:44:04.793053+00:00",
+  "today": "2027-01-01",
   "counts": {
     "total": 14,
-    "new": 2,
+    "new": 0,
     "tier1": 0,
     "tier2": 0,
     "tier3": 2,
@@ -565,7 +565,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-31",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "tikehau",
@@ -593,7 +593,7 @@
         "French required — a real filter at A2."
       ],
       "first_seen": "2026-12-31",
-      "is_new": true
+      "is_new": false
     },
     {
       "firm_slug": "eiffel",
